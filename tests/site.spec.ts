@@ -42,16 +42,16 @@ test.describe('Desktop 1280x720', () => {
   test('TC-03 (AC-03) switching language keeps the page and changes text, title and lang', async ({ page }) => {
     await page.goto('/en/experience');
     const cases = [
-      ['ҚАЗ', 'kk', 'Тәжірибе және жобалар'],
-      ['РУС', 'ru', 'Опыт и проекты'],
-      ['ENG', 'en', 'Experience & Projects'],
+      ['ҚАЗ', 'kk', 'Тәжірибе және жобалар', 'Ильяс Айтхожа'],
+      ['РУС', 'ru', 'Опыт и проекты', 'Ильяс Айтхожа'],
+      ['ENG', 'en', 'Experience & Projects', 'Ilyas Aitkhozha'],
     ];
-    for (const [button, lang, heading] of cases) {
+    for (const [button, lang, heading, name] of cases) {
       await page.getByRole('button', { name: button }).click();
       await expect(page).toHaveURL(`/${lang}/experience`);
       await expect(page.locator('html')).toHaveAttribute('lang', lang);
       await expect(page.locator('h1')).toHaveText(heading);
-      await expect(page).toHaveTitle(`${heading} — Ilyas Aitkhozha`);
+      await expect(page).toHaveTitle(`${heading} — ${name}`);
     }
     // no English left in the Kazakh menu
     await page.getByRole('button', { name: 'ҚАЗ' }).click();
@@ -165,6 +165,7 @@ test.describe('Desktop 1280x720', () => {
 
   test('TC-12a (AC-12, automated part) keyboard: skip link first, all controls focusable with visible outline', async ({ page }) => {
     await page.goto('/en/contact');
+    await expect(page.locator('h1')).toBeVisible(); // wait until the app has rendered
     await page.keyboard.press('Tab');
     await expect(page.locator(':focus')).toHaveClass(/skip-link/);
     const seen: string[] = [];

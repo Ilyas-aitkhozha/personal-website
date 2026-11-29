@@ -6,7 +6,7 @@ The live InfinityFree site blocks automated clients, so deployed-site checks are
 
 ## 1. Requirements traceability (AC -> test -> result)
 
-| AC | Requirement | Test(s) | Type | Result (run 2, 29.11 16:58) |
+| AC | Requirement | Test(s) | Type | Result (run 2, 29.11 16:55) |
 |---|---|---|---|---|
 | AC-01 | Home shows name, photo, role, menu without scrolling at 1280x720 | TC-01 | Auto | Pass |
 | AC-02 | Menu links open the matching page | TC-02 | Auto | Pass |
@@ -17,7 +17,7 @@ The live InfinityFree site blocks automated clients, so deployed-site checks are
 | AC-07 | External links: new tab + `noopener noreferrer` | TC-07 | Auto | Pass |
 | AC-08 | Contact links and privacy statement | TC-08 | Auto | Pass |
 | AC-09 | Invalid form: translated errors, nothing opens | TC-09 (en, kk) | Auto | Pass |
-| AC-10 | Valid form opens mail app with address, subject, message | TC-10a (validation + exact mailto URL) / TC-10 (real mail app) | Auto / Manual | Pass / **pending (author)** |
+| AC-10 | Valid form opens mail app with address, subject, message | TC-10a (validation + exact mailto URL) / TC-10 (real browser) | Auto / Manual | Pass / Partial: Firefox shows its mailto-handler chooser (`evidence/tests/TC-10_mailto_firefox_handler.png`); opened compose window not yet captured |
 | AC-11 | 375 px: no horizontal scroll, text >= 16 px, menu button works | TC-11 (15 pages) | Auto | Pass |
 | AC-12 | Keyboard access with visible focus | TC-12a (Tab cycle, outline on every stop) / TC-12 (manual) | Auto / Manual | Pass / **pending (author)** |
 | AC-13 | Correct page language, photo alt text | TC-13, TC-17, TC-18 | Auto | Pass |
@@ -33,7 +33,8 @@ The live InfinityFree site blocks automated clients, so deployed-site checks are
 | Run | Commit | Result | Raw output |
 |---|---|---|---|
 | 1 | `6740d59` | 17 passed, 4 failed | `evidence/tests/run1_before_fixes.txt`, `run1_results.json` |
-| 2 | fix commit | 24 passed, 0 failed | `evidence/tests/run2_after_fixes.txt`, `run2_results.json` |
+| 2 | `b2a3630` | 24 passed, 0 failed | `evidence/tests/run2_after_fixes.txt`, `run2_results.json` |
+| 3 | translation review commit | 24 passed (TC-12a also 10/10 on repeat) | `evidence/tests/run3_after_translation_review.txt`, `run3_results.json` |
 
 ## 3. Defects found and corrected
 
@@ -46,10 +47,11 @@ The live InfinityFree site blocks automated clients, so deployed-site checks are
 | DEF-05 | Code review after E04 | `<nav>` labelled "Home"; language buttons without `lang` / pressed state; divider read aloud | `navLabel` key in 3 languages, `role="group"`, `lang`, `aria-pressed`, `aria-hidden` divider | TC-18, axe |
 | DEF-06 | Code review | Language switch used `replace`, so Back did not return to the previous language (contradicted DD-02) | Normal navigation (history entry) | TC-16 |
 | DEF-07 | Live 404 screenshot | Three `<h1>` on the 404 page, no language marking per block | One `<h1>`, other languages `<h2>` (smaller), `lang` on each block | TC-17 |
+| TEST-02 | Run 3 | Flaky test: TC-12a pressed Tab before the app had rendered, so the first focus was not on the skip link (failed once, passed 5/5 on repeat) | Test waits for the `<h1>` before pressing Tab | Run 3 + 10 repeats, all passed |
 | TEST-01 | Run 1 | Test defect (not a site defect): TC-12a pressed Tab 30 times on a page with ~16 controls and treated focus returning to `<body>` as a failure | Loop stops when focus leaves the page | Run 2 |
 
 ## 4. Manual tests still to do (author)
-- TC-10: valid form opens the real mail app (desktop + phone).
+- TC-10: choose Gmail in the Firefox dialog and capture the pre-filled compose window.
 - TC-12: keyboard-only walk through all pages, including the mobile menu.
 - TC-14 (live): Ctrl+F5 on `/ru/education` on the public URL.
 - TC-15: Chrome, Firefox, Edge on desktop; Safari on iPhone.

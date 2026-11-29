@@ -1,0 +1,420 @@
+## nav.home
+EN: Home
+RU: Главная
+KK: Басты бет
+## nav.education
+EN: Education
+RU: Образование
+KK: Білім
+## nav.experience
+EN: Experience
+RU: Опыт
+KK: Тәжірибе
+## nav.beyond
+EN: Beyond Study
+RU: Вне учёбы
+KK: Оқудан тыс
+## nav.contact
+EN: Contact
+RU: Контакты
+KK: Байланыс
+## navLabel
+EN: Main navigation
+RU: Основное меню
+KK: Негізгі мәзір
+## langLabel
+EN: Language
+RU: Язык
+KK: Тіл
+## languageOptions.kk
+EN: ҚАЗ
+RU: ҚАЗ
+KK: ҚАЗ
+## languageOptions.ru
+EN: РУС
+RU: РУС
+KK: РУС
+## languageOptions.en
+EN: ENG
+RU: ENG
+KK: ENG
+## skip
+EN: Skip to content
+RU: Перейти к содержанию
+KK: Мазмұнға өту
+## menuOpen
+EN: Open menu
+RU: Открыть меню
+KK: Мәзірді ашу
+## menuClose
+EN: Close menu
+RU: Закрыть меню
+KK: Мәзірді жабу
+## footer
+EN: © 2026 Ilyas Aitkhozha · Privacy
+RU: © 2026 Ильяс Айтхожа · Конфиденциальность
+KK: © 2026 Ильяс Айтхожа · Құпиялылық
+## noscript
+EN: This website needs JavaScript.
+RU: Для работы сайта нужен JavaScript.
+KK: Сайт жұмыс істеуі үшін JavaScript қажет.
+## meta.description
+EN: Personal website of Ilyas Aitkhozha, Information Systems student at KBTU and future Data Scientist.
+RU: Личный сайт Ильяса Айтхожи, студента направления «Информационные системы» в КБТУ и будущего Data Scientist.
+KK: Ильяс Айтхожаның жеке сайты — ҚБТУ-дің «Ақпараттық жүйелер» бағытының студенті және болашақ Data Scientist.
+## titles.home
+EN: Home
+RU: Главная
+KK: Басты бет
+## titles.education
+EN: Education
+RU: Образование
+KK: Білім
+## titles.experience
+EN: Experience & Projects
+RU: Опыт и проекты
+KK: Тәжірибе және жобалар
+## titles.beyond
+EN: Beyond Study
+RU: Вне учёбы
+KK: Оқудан тыс
+## titles.contact
+EN: Contact
+RU: Контакты
+KK: Байланыс
+## titles.notFound
+EN: Page not found
+RU: Страница не найдена
+KK: Бет табылмады
+## home.label
+EN: Information Systems · KBTU
+RU: Информационные системы · КБТУ
+KK: Ақпараттық жүйелер · ҚБТУ
+## home.name.0
+EN: Ilyas
+RU: Ильяс
+KK: Ильяс
+## home.name.1
+EN: Aitkhozha
+RU: Айтхожа
+KK: Айтхожа
+## home.role
+EN: Third-year student. Future Data Scientist.
+RU: Студент 3 курса. Будущий Data Scientist.
+KK: 3-курс студенті. Болашақ Data Scientist.
+## home.intro
+EN: I study Information Systems at Kazakh-British Technical University in Almaty and work with data: SQL, Python and machine learning. I have worked as an Expert Data Miner at Kazakhtelecom and built the AI part of a candidate-scoring system at the Decentrathon 5.0 hackathon.
+RU: Я учусь на направлении «Информационные системы» в Казахстанско-Британском техническом университете в Алматы и работаю с данными: SQL, Python и машинное обучение. Работал Expert Data Miner в «Казахтелекоме», а на хакатоне Decentrathon 5.0 сделал AI-часть системы оценки кандидатов.
+KK: Мен Алматыдағы Қазақстан-Британ техникалық университетінде «Ақпараттық жүйелер» бағыты бойынша оқимын және деректермен жұмыс істеймін: SQL, Python және машиналық оқыту. «Қазақтелеком» компаниясында Expert Data Miner болып жұмыс істедім, ал Decentrathon 5.0 хакатонында үміткерлерді бағалау жүйесінің AI бөлігін жасадым.
+## home.buttons.experience
+EN: See experience
+RU: Смотреть опыт
+KK: Тәжірибені көру
+## home.buttons.contact
+EN: Contact me
+RU: Связаться
+KK: Байланысу
+## home.facts.0
+EN: Now — KBTU, 3rd year
+RU: Сейчас — КБТУ, 3 курс
+KK: Қазір — ҚБТУ, 3-курс
+## home.facts.1
+EN: Last role — Kazakhtelecom
+RU: Последняя роль — «Казахтелеком»
+KK: Соңғы жұмыс — «Қазақтелеком»
+## home.facts.2
+EN: Focus — ML, statistics, SQL
+RU: Фокус — ML, статистика, SQL
+KK: Бағыт — ML, статистика, SQL
+## home.photoAlt
+EN: Ilyas Aitkhozha outdoors in a park, wearing a dark navy sweatshirt
+RU: Ильяс Айтхожа в парке, в тёмно-синей кофте
+KK: Ильяс Айтхожа саябақта, қою көк жейде киген
+## education.label
+EN: 01 / Education
+RU: 01 / Образование
+KK: 01 / Білім
+## education.heading
+EN: Education
+RU: Образование
+KK: Білім
+## education.kicker
+EN: KBTU / 2024 — present
+RU: КБТУ / 2024 — н. в.
+KK: ҚБТУ / 2024 — қазір
+## education.university
+EN: Kazakh-British Technical University (KBTU), Almaty — School of Information Technology and Engineering (SITE) — Bachelor's programme: Information Systems — 3rd year (2024 – present)
+RU: Казахстанско-Британский технический университет (КБТУ), Алматы — Школа информационных технологий и инженерии (SITE) — Бакалавриат: «Информационные системы» — 3 курс (2024 – по настоящее время)
+KK: Қазақстан-Британ техникалық университеті (ҚБТУ), Алматы — Ақпараттық технологиялар және инженерия мектебі (SITE) — Бакалавриат: «Ақпараттық жүйелер» — 3-курс (2024 – қазіргі уақытқа дейін)
+## education.school
+EN: Previous school — Gymnasium No. 5, Astana
+RU: Предыдущая школа — Гимназия № 5, Астана
+KK: Бұрынғы мектеп — № 5 гимназия, Астана
+## education.subjectsHeading
+EN: Completed subjects
+RU: Пройденные предметы
+KK: Өтілген пәндер
+## education.subjects.0.title
+EN: Introduction to Machine Learning
+RU: Introduction to Machine Learning
+KK: Introduction to Machine Learning
+## education.subjects.0.text
+EN: Supervised and unsupervised learning: regression, classification, clustering and how to evaluate a model.
+RU: Обучение с учителем и без: регрессия, классификация, кластеризация и оценка качества модели.
+KK: Мұғаліммен және мұғалімсіз оқыту: регрессия, жіктеу, кластерлеу және модель сапасын бағалау.
+## education.subjects.1.title
+EN: Object-Oriented Programming and Design
+RU: Object-Oriented Programming and Design
+KK: Object-Oriented Programming and Design
+## education.subjects.1.text
+EN: Classes, inheritance, polymorphism, and design principles for code that is easy to change.
+RU: Классы, наследование, полиморфизм и принципы проектирования кода, который легко изменять.
+KK: Кластар, мұрагерлік, полиморфизм және оңай өзгертуге болатын кодты жобалау принциптері.
+## education.subjects.2.title
+EN: IT Infrastructure and Computer Networks
+RU: IT Infrastructure and Computer Networks
+KK: IT Infrastructure and Computer Networks
+## education.subjects.2.text
+EN: Network models, TCP/IP, IP addressing and routing, and the services that keep IT systems running.
+RU: Сетевые модели, TCP/IP, IP-адресация и маршрутизация, сервисы, на которых держатся IT-системы.
+KK: Желі модельдері, TCP/IP, IP-адрестеу және маршрутизация, IT жүйелерінің жұмысын қамтамасыз ететін сервистер.
+## education.subjects.3.title
+EN: Advanced Statistics
+RU: Advanced Statistics
+KK: Advanced Statistics
+## education.subjects.3.text
+EN: Probability distributions, hypothesis testing and regression analysis for drawing conclusions from data.
+RU: Распределения вероятностей, проверка гипотез и регрессионный анализ для выводов на основе данных.
+KK: Ықтималдық үлестірімдері, гипотезаларды тексеру және деректерден қорытынды жасауға арналған регрессиялық талдау.
+## experience.label
+EN: 02 / Experience & Projects
+RU: 02 / Опыт и проекты
+KK: 02 / Тәжірибе және жобалар
+## experience.heading
+EN: Experience & Projects
+RU: Опыт и проекты
+KK: Тәжірибе және жобалар
+## experience.workHeading
+EN: Work experience
+RU: Опыт работы
+KK: Жұмыс тәжірибесі
+## experience.job
+EN: Expert Data Miner — Kazakhtelecom — October 2025 – January 2026
+RU: Expert Data Miner — «Казахтелеком» — октябрь 2025 – январь 2026
+KK: Expert Data Miner — «Қазақтелеком» — 2025 жылғы қазан – 2026 жылғы қаңтар
+## experience.bullets.0
+EN: Cut an address lookup query from 3 minutes to under 5 seconds per district by combining column pruning, CTE materialization and district-level indexing.
+RU: Ускорил запрос поиска адресов с 3 минут до менее 5 секунд на район за счёт отсечения лишних столбцов, материализации CTE и индексации по районам.
+KK: Артық бағандарды алып тастау, CTE материализациясы және аудандар бойынша индекстеу арқылы мекенжай іздеу сұрауын бір ауданға 3 минуттан 5 секундқа дейін жылдамдаттым.
+## experience.bullets.1
+EN: Automated the collection and structuring of about 3,900 residential complex listings in 59 cities of Kazakhstan (krisha.kz, korter.kz), geocoded the addresses and ran EDA to find geographic clusters for potential service expansion.
+RU: Автоматизировал сбор и структурирование около 3 900 объявлений о жилых комплексах в 59 городах Казахстана (krisha.kz, korter.kz), геокодировал адреса и провёл EDA, чтобы найти географические кластеры для возможного расширения услуг.
+KK: Қазақстанның 59 қаласындағы шамамен 3 900 тұрғын үй кешені туралы хабарландыруды (krisha.kz, korter.kz) жинау мен құрылымдауды автоматтандырдым, мекенжайларды геокодтап, қызметті кеңейтуге болатын географиялық кластерлерді табу үшін EDA жүргіздім.
+## experience.bullets.2
+EN: Cleaned, validated and standardized more than 50,000 address records: split raw strings into street type, name and house fields, removed duplicates and fixed inconsistent formatting.
+RU: Очистил, проверил и привёл к единому формату более 50 000 адресных записей: разбил исходные строки на тип улицы, название и номер дома, удалил дубликаты и исправил неоднородное форматирование.
+KK: 50 000-нан астам мекенжай жазбасын тазалап, тексеріп, бірыңғай форматқа келтірдім: бастапқы жолдарды көше түрі, атауы және үй нөмірі өрістеріне бөлдім, қайталанатын жазбаларды жойып, әртүрлі форматтауды түзедім.
+## experience.projectsHeading
+EN: Projects
+RU: Проекты
+KK: Жобалар
+## experience.projectName
+EN: InVision U — AI Candidate Scoring System
+RU: InVision U — AI-система оценки кандидатов
+KK: InVision U — үміткерлерді бағалайтын AI жүйесі
+## experience.projectMeta
+EN: Decentrathon 5.0, AI inDrive track, April 2026
+RU: Decentrathon 5.0, трек AI inDrive, апрель 2026
+KK: Decentrathon 5.0, AI inDrive трегі, 2026 жылғы сәуір
+## experience.role
+EN: Team of 4. I was responsible for the AI part.
+RU: Команда из 4 человек. Я отвечал за AI-часть.
+KK: 4 адамнан тұратын команда. Мен AI бөліміне жауап бердім.
+## experience.text
+EN: A system that helps the admissions committee of inDrive's InVision U programme find candidates by growth potential, not only by grades. An XGBoost model gives a recommendation, SHAP values explain it, and a separate fairness audit checks for bias by city and school type. The final decision always stays with people.
+RU: Система, которая помогает приёмной комиссии программы InVision U от inDrive находить кандидатов по потенциалу роста, а не только по оценкам. Модель XGBoost даёт рекомендацию, значения SHAP её объясняют, а отдельный аудит справедливости проверяет, нет ли перекоса по городу и типу школы. Окончательное решение всегда принимают люди.
+KK: inDrive-тың InVision U бағдарламасының қабылдау комиссиясына үміткерлерді тек бағасы бойынша емес, даму әлеуеті бойынша табуға көмектесетін жүйе. XGBoost моделі ұсыныс береді, SHAP мәндері оны түсіндіреді, ал жеке әділдік аудиті қала мен мектеп түрі бойынша біржақтылықтың жоқтығын тексереді. Соңғы шешімді әрқашан адамдар қабылдайды.
+## experience.tags.0
+EN: Python
+RU: Python
+KK: Python
+## experience.tags.1
+EN: XGBoost
+RU: XGBoost
+KK: XGBoost
+## experience.tags.2
+EN: scikit-learn
+RU: scikit-learn
+KK: scikit-learn
+## experience.tags.3
+EN: SHAP
+RU: SHAP
+KK: SHAP
+## experience.tags.4
+EN: FastAPI
+RU: FastAPI
+KK: FastAPI
+## experience.tags.5
+EN: React
+RU: React
+KK: React
+## experience.link
+EN: View on GitHub
+RU: Открыть на GitHub
+KK: GitHub-та ашу
+## experience.linkUrl
+EN: https://github.com/Ilyas-aitkhozha/Indrive-AI
+RU: https://github.com/Ilyas-aitkhozha/Indrive-AI
+KK: https://github.com/Ilyas-aitkhozha/Indrive-AI
+## experience.certHeading
+EN: Courses and certificates
+RU: Курсы и сертификаты
+KK: Курстар мен сертификаттар
+## experience.cert
+EN: Data Analytics: Advanced Microsoft Excel, SQL, Python and Power BI — DataGroup Qazaqstan — January – July 2026, 174 academic hours
+RU: «Аналитика данных: продвинутый Microsoft Excel, SQL, Python и Power BI» — DataGroup Qazaqstan — январь – июль 2026, 174 академических часа
+KK: «Деректер аналитикасы: Microsoft Excel (кеңейтілген деңгей), SQL, Python және Power BI» — DataGroup Qazaqstan — 2026 жылғы қаңтар – шілде, 174 академиялық сағат
+## beyond.label
+EN: 03 / Beyond Study
+RU: 03 / Вне учёбы
+KK: 03 / Оқудан тыс
+## beyond.heading
+EN: Beyond Study
+RU: Вне учёбы
+KK: Оқудан тыс
+## beyond.hobbiesHeading
+EN: Hobbies
+RU: Хобби
+KK: Хоббилер
+## beyond.hobbies.0
+EN: Football
+RU: Футбол
+KK: Футбол
+## beyond.hobbies.1
+EN: Video games
+RU: Видеоигры
+KK: Бейне ойындар
+## beyond.activitiesHeading
+EN: Extracurricular activities
+RU: Внеучебная деятельность
+KK: Сабақтан тыс іс-шаралар
+## beyond.activities
+EN: Hackathons — Decentrathon 5.0 (AI inDrive track, 2026), where I worked on the AI part of a team project.
+RU: Хакатоны — Decentrathon 5.0 (трек AI inDrive, 2026), где я отвечал за AI-часть командного проекта.
+KK: Хакатондар — Decentrathon 5.0 (AI inDrive трегі, 2026), онда командалық жобаның AI бөліміне жауап бердім.
+## beyond.plansHeading
+EN: Future plans
+RU: Планы на будущее
+KK: Болашақ жоспарлар
+## beyond.plans
+EN: I want to become a Data Scientist. My next steps are to finish my degree at KBTU, go deeper into machine learning and statistics, and build more projects on real data.
+RU: Я хочу стать Data Scientist. Ближайшие шаги — окончить КБТУ, глубже изучить машинное обучение и статистику и сделать больше проектов на реальных данных.
+KK: Мен Data Scientist болғым келеді. Алдағы қадамдарым — ҚБТУ-ді бітіру, машиналық оқыту мен статистиканы тереңірек меңгеру және нақты деректермен көбірек жоба жасау.
+## contact.label
+EN: 04 / Contact
+RU: 04 / Контакты
+KK: 04 / Байланыс
+## contact.heading
+EN: Contact
+RU: Контакты
+KK: Байланыс
+## contact.intro
+EN: The easiest way to reach me is Telegram or e-mail.
+RU: Проще всего связаться со мной в Telegram или по почте.
+KK: Маған Telegram немесе электрондық пошта арқылы хабарласқан ыңғайлы.
+## contact.links.0.label
+EN: Telegram
+RU: Telegram
+KK: Telegram
+## contact.links.0.text
+EN: @Tsukiakar1
+RU: @Tsukiakar1
+KK: @Tsukiakar1
+## contact.links.0.href
+EN: https://t.me/Tsukiakar1
+RU: https://t.me/Tsukiakar1
+KK: https://t.me/Tsukiakar1
+## contact.links.0.external
+EN: true
+RU: true
+KK: true
+## contact.links.1.label
+EN: E-mail
+RU: Почта
+KK: Пошта
+## contact.links.1.text
+EN: Write to me
+RU: Написать мне
+KK: Маған жазу
+## contact.links.1.href
+EN: mailto:tsuk111akari@gmail.com
+RU: mailto:tsuk111akari@gmail.com
+KK: mailto:tsuk111akari@gmail.com
+## contact.links.1.external
+EN: false
+RU: false
+KK: false
+## contact.links.2.label
+EN: GitHub
+RU: GitHub
+KK: GitHub
+## contact.links.2.text
+EN: Ilyas-aitkhozha
+RU: Ilyas-aitkhozha
+KK: Ilyas-aitkhozha
+## contact.links.2.href
+EN: https://github.com/Ilyas-aitkhozha
+RU: https://github.com/Ilyas-aitkhozha
+KK: https://github.com/Ilyas-aitkhozha
+## contact.links.2.external
+EN: true
+RU: true
+KK: true
+## contact.form.heading
+EN: Send a message
+RU: Написать сообщение
+KK: Хабарлама жіберу
+## contact.form.name
+EN: Your name
+RU: Ваше имя
+KK: Атыңыз
+## contact.form.message
+EN: Message
+RU: Сообщение
+KK: Хабарлама
+## contact.form.submit
+EN: Open in e-mail app
+RU: Открыть в почтовом приложении
+KK: Пошта қолданбасында ашу
+## contact.form.hint
+EN: The button opens your own e-mail app. This site does not send or store your message.
+RU: Кнопка открывает ваше почтовое приложение. Сайт не отправляет и не хранит ваше сообщение.
+KK: Батырма сіздің пошта қолданбаңызды ашады. Сайт хабарламаңызды жібермейді және сақтамайды.
+## contact.errors.name
+EN: Please enter your name.
+RU: Введите ваше имя.
+KK: Атыңызды енгізіңіз.
+## contact.errors.message
+EN: The message must be at least 10 characters long.
+RU: Сообщение должно содержать не менее 10 символов.
+KK: Хабарлама кемінде 10 таңбадан тұруы керек.
+## contact.mailSubject
+EN: Message from the website
+RU: Сообщение с сайта
+KK: Сайттан келген хабарлама
+## contact.privacyHeading
+EN: Privacy
+RU: Конфиденциальность
+KK: Құпиялылық
+## contact.privacy
+EN: This website does not use cookies, analytics or trackers and does not store any data. The contact form only opens your own e-mail app. I publish only information I chose to share: no phone number, address or grades.
+RU: Сайт не использует cookies, аналитику и трекеры и не хранит никаких данных. Форма только открывает ваше почтовое приложение. Я публикую только то, чем сам решил поделиться: без номера телефона, адреса и оценок.
+KK: Бұл сайт cookie файлдарын, аналитиканы және трекерлерді қолданбайды және ешқандай дерек сақтамайды. Байланыс формасы тек сіздің пошта қолданбаңызды ашады. Мен өзім бөлісуге шешкен ақпаратты ғана жариялаймын: телефон нөмірі, мекенжай және бағалар жоқ.
+## notFound.heading
+EN: Page not found
+RU: Страница не найдена
+KK: Бет табылмады
+## notFound.link
+EN: Back to home
+RU: На главную
+KK: Басты бетке оралу
