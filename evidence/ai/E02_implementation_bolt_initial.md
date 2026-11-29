@@ -6,7 +6,7 @@
 - Date / time: 29 November 2026, about 12:20 (Asia/Qyzylorda) - TO CONFIRM
 - Bolt project link: TO FILL
 - Input: full text of `prompts/01_initial_prompt.md` + attached `photo.jpg`
-- Output kept as commit `0691bca` (unchanged export)
+- Output kept as commit `adbcaf8` (unchanged export)
 
 ## Exact prompt
 See `prompts/01_initial_prompt.md` (sent verbatim, no edits).
@@ -41,7 +41,7 @@ See `prompts/01_initial_prompt.md` (sent verbatim, no edits).
 | "Production ready" | **No** | Problems found on inspection, see below |
 
 Problems found in the generated code (not mentioned by Bolt):
-1. Unused dependency `@supabase/supabase-js` added by the template; it pulled in `ws` with a **high** severity advisory (`npm audit`). Removed in commit `afe533b`.
+1. Unused dependency `@supabase/supabase-js` added by the template; it pulled in `ws` with a **high** severity advisory (`npm audit`). Removed in commit `cb69de7`.
 2. `index.html` pointed `og:image` / `twitter:image` to Bolt's default picture on bolt.new. Removed.
 3. Hard-coded English text "KBTU / 2024 — present" on the Education page in every language (breaks NFR-07 / complete translation). Moved to content files.
 4. Package still named `vite-react-typescript-starter`. Renamed.
