@@ -1,0 +1,36 @@
+## 2026-11-29T16:46:45+05:00 E04 refactoring check
+### before: commit 909ce7d, after: working tree
+### npm run typecheck
+> tsc --noEmit -p tsconfig.app.json
+
+### npm run lint
+> eslint .
+
+### npm run build
+dist/assets/index-C_lt8M8w.css                              15.82 kB │ gzip:  4.45 kB
+dist/assets/index-BXoXwruY.js                              214.48 kB │ gzip: 70.76 kB
+✓ built in 2.38s
+### snapshot comparison (python3 scripts/compare_snapshots.py before after)
+compared: 41, identical: 41, different: 0 []
+### code size
+   32 src/App.tsx
+   23 src/i18n.ts
+   12 src/hooks/usePageMeta.ts
+   15 src/components/Footer.tsx
+   62 src/components/Header.tsx
+    9 src/components/LanguageGuard.tsx
+   38 src/components/LanguageSwitcher.tsx
+   20 src/components/Layout.tsx
+   10 src/components/PageIntro.tsx
+   13 src/components/RedirectRoot.tsx
+   35 src/pages/Beyond.tsx
+   92 src/pages/Contact.tsx
+   30 src/pages/Education.tsx
+   48 src/pages/Experience.tsx
+   49 src/pages/Home.tsx
+   23 src/pages/NotFound.tsx
+  511 total
+### longest line in code files (chars)
+110
+### before: src/App.tsx
+39 lines, longest line 2266 chars
