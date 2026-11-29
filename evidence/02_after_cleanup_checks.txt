@@ -1,0 +1,21 @@
+## 2026-11-29T12:24:47+05:00 after manual cleanup
+### npm run typecheck
+
+> ilyas-aitkhozha-website@0.1.0 typecheck
+> tsc --noEmit -p tsconfig.app.json
+
+exit=0
+### npm run lint
+
+> ilyas-aitkhozha-website@0.1.0 lint
+> eslint .
+
+exit=0
+### npm run build
+dist/assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2      85.07 kB
+dist/assets/index-BrWGKZvh.css                              15.77 kB │ gzip:  4.44 kB
+dist/assets/index-D19cCQAU.js                              214.43 kB │ gzip: 70.64 kB
+✓ built in 2.22s
+exit=0
+### npm audit --omit=dev
+found 0 vulnerabilities

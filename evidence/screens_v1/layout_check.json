@@ -1,0 +1,326 @@
+{
+ "desktop http://localhost:4173/kk": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "kk",
+  "title": "Басты бет — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/kk/education": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "kk",
+  "title": "Білім — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/kk/experience": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "kk",
+  "title": "Тәжірибе және жобалар — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/kk/beyond": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "kk",
+  "title": "Оқудан тыс — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/kk/contact": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "kk",
+  "title": "Байланыс — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/kk/nope": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "en",
+  "title": "Page not found — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/ru": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "ru",
+  "title": "Главная — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/ru/education": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "ru",
+  "title": "Образование — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/ru/experience": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "ru",
+  "title": "Опыт и проекты — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/ru/beyond": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "ru",
+  "title": "Вне учёбы — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/ru/contact": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "ru",
+  "title": "Контакты — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/ru/nope": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "en",
+  "title": "Page not found — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/en": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "en",
+  "title": "Home — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/en/education": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "en",
+  "title": "Education — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/en/experience": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "en",
+  "title": "Experience & Projects — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/en/beyond": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "en",
+  "title": "Beyond Study — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/en/contact": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "en",
+  "title": "Contact — Ilyas Aitkhozha"
+ },
+ "desktop http://localhost:4173/en/nope": {
+  "scrollWidth": 1280,
+  "viewport": 1280,
+  "lang": "en",
+  "title": "Page not found — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/kk": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "kk",
+  "title": "Басты бет — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/kk/education": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "kk",
+  "title": "Білім — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/kk/experience": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "kk",
+  "title": "Тәжірибе және жобалар — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/kk/beyond": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "kk",
+  "title": "Оқудан тыс — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/kk/contact": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "kk",
+  "title": "Байланыс — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/kk/nope": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "en",
+  "title": "Page not found — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/ru": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "ru",
+  "title": "Главная — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/ru/education": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "ru",
+  "title": "Образование — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/ru/experience": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "ru",
+  "title": "Опыт и проекты — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/ru/beyond": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "ru",
+  "title": "Вне учёбы — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/ru/contact": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "ru",
+  "title": "Контакты — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/ru/nope": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "en",
+  "title": "Page not found — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/en": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "en",
+  "title": "Home — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/en/education": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "en",
+  "title": "Education — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/en/experience": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "en",
+  "title": "Experience & Projects — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/en/beyond": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "en",
+  "title": "Beyond Study — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/en/contact": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "en",
+  "title": "Contact — Ilyas Aitkhozha"
+ },
+ "mobile http://localhost:4173/en/nope": {
+  "scrollWidth": 375,
+  "viewport": 375,
+  "lang": "en",
+  "title": "Page not found — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/kk": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "kk",
+  "title": "Басты бет — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/kk/education": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "kk",
+  "title": "Білім — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/kk/experience": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "kk",
+  "title": "Тәжірибе және жобалар — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/kk/beyond": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "kk",
+  "title": "Оқудан тыс — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/kk/contact": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "kk",
+  "title": "Байланыс — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/kk/nope": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "en",
+  "title": "Page not found — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/ru": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "ru",
+  "title": "Главная — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/ru/education": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "ru",
+  "title": "Образование — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/ru/experience": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "ru",
+  "title": "Опыт и проекты — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/ru/beyond": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "ru",
+  "title": "Вне учёбы — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/ru/contact": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "ru",
+  "title": "Контакты — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/ru/nope": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "en",
+  "title": "Page not found — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/en": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "en",
+  "title": "Home — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/en/education": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "en",
+  "title": "Education — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/en/experience": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "en",
+  "title": "Experience & Projects — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/en/beyond": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "en",
+  "title": "Beyond Study — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/en/contact": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "en",
+  "title": "Contact — Ilyas Aitkhozha"
+ },
+ "w320 http://localhost:4173/en/nope": {
+  "scrollWidth": 320,
+  "viewport": 320,
+  "lang": "en",
+  "title": "Page not found — Ilyas Aitkhozha"
+ }
+}

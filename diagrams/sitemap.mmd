@@ -1,0 +1,14 @@
+flowchart TD
+    ROOT["/ (root)<br/>redirects to last chosen language, default /en"] --> KK["/kk"]
+    ROOT --> RU["/ru"]
+    ROOT --> EN["/en"]
+    subgraph "Each language: /:lang"
+        H["Home<br/>/:lang"] --- E["Education<br/>/:lang/education"]
+        H --- X["Experience & Projects<br/>/:lang/experience"]
+        H --- B["Beyond Study<br/>/:lang/beyond"]
+        H --- C["Contact<br/>/:lang/contact"]
+        NF["404 Not found<br/>any other path"]
+    end
+    EN --> H
+    KK --> H
+    RU --> H

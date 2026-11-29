@@ -1,0 +1,22 @@
+sequenceDiagram
+    actor V as Visitor
+    participant LS as LanguageSwitcher
+    participant R as Router (react-router)
+    participant L as Layout / Page
+    participant C as Content (kk/ru/en.ts)
+    participant S as localStorage
+
+    V->>LS: clicks "ҚАЗ" on /en/education
+    LS->>R: navigate("/kk/education")
+    LS->>S: setItem("lang", "kk") (try/catch)
+    R->>L: render Education with lang = "kk"
+    L->>C: getContent("kk")
+    C-->>L: typed dictionary (same keys for all languages)
+    L->>L: set <html lang="kk">, document.title, meta description
+    L-->>V: Education page in Kazakh, same scroll context, menu item still active
+
+    Note over V,S: Later visit to "/"
+    V->>R: open "/"
+    R->>S: getItem("lang")
+    S-->>R: "kk" (or null -> "en")
+    R-->>V: redirect to /kk
