@@ -68,7 +68,8 @@ h1 { font-size: clamp(52px, 7vw, 106px); line-height: .94; letter-spacing: -.075
 .work-block li::before { content: '—'; position: absolute; left: 0; color: #2f3fd6; }
 .side-stack { display: flex; flex-direction: column; gap: 32px; }
 .project-card { background: #e6e3dc; padding: 30px; }
-.project-card h2 { font-size: 28px; line-height: 1.15; margin: 40px 0 18px; }
+.project-card h2 { font-size: 28px; line-height: 1.15; margin: 40px 0 8px; }
+.project-meta { font-size: 13px; margin-bottom: 18px; }
 .project-role { font-weight: 650; color: #141414 !important; }
 .tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 25px 0; }
 .tags span { border: 1px solid #bbb7ae; padding: 5px 9px; font-size: 12px; color: #5c5a55; }
