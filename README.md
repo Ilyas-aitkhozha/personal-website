@@ -25,7 +25,17 @@ All visible copy lives in `src/content/kk.ts`, `src/content/ru.ts`, and `src/con
 
 ## Deploy to InfinityFree
 
-Run the production build, then upload everything inside `dist/` to the hosting account's public web directory. Keep `dist/.htaccess` in the uploaded files so HTTPS redirects and client-side routes continue to work. The project is static and does not need a database, server runtime, cookies, or analytics.
+Live site: https://24b031612.freedev.app
+
+1. `npm run build`
+2. InfinityFree client area -> Hosting Accounts -> Manage -> File Manager -> `htdocs/`.
+3. Remove old files, upload a zip of the *contents* of `dist/` and extract it directly into `htdocs/` (or upload the files themselves; make sure the hidden `.htaccess` is included).
+4. `htdocs/` must contain `index.html`, `.htaccess`, `photo.jpg` and `assets/`.
+5. Check the public URL in a browser: every language, `/kk/contact` after reload, `/abc` (404), mobile layout.
+
+`.htaccess` redirects HTTP to HTTPS and sends unknown paths to `index.html` so client-side routes work after reload. The free subdomain uses InfinityFree's system-wide SSL certificate.
+
+Hosting limitation: InfinityFree's anti-bot protection blocks automated clients (curl, fetchers), so the live site is checked in a real browser; automated tests run locally against the same build. The project is static and does not need a database, server runtime, cookies, or analytics.
 
 ## Licenses
 
