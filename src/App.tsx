@@ -1,39 +1,32 @@
-import { useEffect, useState, type FormEvent } from 'react';
-import { BrowserRouter, Link, Navigate, Outlet, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom';
-import { ArrowUpRight, Menu, X } from 'lucide-react';
-import { en } from '@/content/en';
-import { kk } from '@/content/kk';
-import { ru } from '@/content/ru';
-import type { SiteContent } from '@/content/types';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { Layout } from '@/components/Layout';
+import { LanguageGuard } from '@/components/LanguageGuard';
+import { RedirectRoot } from '@/components/RedirectRoot';
+import { Home } from '@/pages/Home';
+import { Education } from '@/pages/Education';
+import { Experience } from '@/pages/Experience';
+import { Beyond } from '@/pages/Beyond';
+import { Contact } from '@/pages/Contact';
+import { NotFound } from '@/pages/NotFound';
 
-type Lang = 'kk' | 'ru' | 'en';
-const content: Record<Lang, SiteContent> = { kk, ru, en };
-const languages: Lang[] = ['kk', 'ru', 'en'];
-
-function getLang(value?: string): Lang | null { return value && languages.includes(value as Lang) ? value as Lang : null; }
-function useSite(): { lang: Lang; text: SiteContent } { const { lang } = useParams(); const valid = getLang(lang); return { lang: valid ?? 'en', text: content[valid ?? 'en'] }; }
-function usePageMeta(title: string, text: SiteContent, lang: Lang) { useEffect(() => { document.documentElement.lang = lang; document.title = `${title} — Ilyas Aitkhozha`; const meta = document.querySelector('meta[name="description"]'); meta?.setAttribute('content', text.meta.description); }, [lang, text, title]); }
-
-const pathFor = (lang: Lang, page: string) => `/${lang}${page ? `/${page}` : ''}`;
-
-function Header({ lang, text }: { lang: Lang; text: SiteContent }) {
-  const location = useLocation(); const navigate = useNavigate(); const [open, setOpen] = useState(false);
-  useEffect(() => { const close = (event: KeyboardEvent) => event.key === 'Escape' && setOpen(false); window.addEventListener('keydown', close); return () => window.removeEventListener('keydown', close); }, []);
-  const changeLanguage = (next: Lang) => { try { localStorage.setItem('lang', next); } catch { /* localStorage can be unavailable */ } const parts = location.pathname.split('/'); parts[1] = next; navigate(parts.join('/') || `/${next}`, { replace: true }); setOpen(false); };
-  const links = [{ to: '', label: text.nav.home }, { to: 'education', label: text.nav.education }, { to: 'experience', label: text.nav.experience }, { to: 'beyond', label: text.nav.beyond }, { to: 'contact', label: text.nav.contact }];
-  return <header className="site-header"><div className="header-inner"><Link className="brand" to={pathFor(lang, '')}>IA<span>.</span></Link><button className="menu-button" aria-expanded={open} aria-label={open ? text.menuClose : text.menuOpen} onClick={() => setOpen(!open)}>{open ? <X size={22} /> : <Menu size={22} />}</button><nav className={open ? 'main-nav is-open' : 'main-nav'} aria-label={text.nav.home}>{links.map((link) => { const active = location.pathname === pathFor(lang, link.to); return <Link key={link.to} to={pathFor(lang, link.to)} className={active ? 'nav-link active' : 'nav-link'} aria-current={active ? 'page' : undefined} onClick={() => setOpen(false)}>{link.label}</Link>; })}</nav><div className="language-switcher" aria-label={text.langLabel}>{languages.map((option, index) => <span key={option}><button className={lang === option ? 'lang-button selected' : 'lang-button'} onClick={() => changeLanguage(option)}>{text.languageOptions[option]}</button>{index < languages.length - 1 && <span className="lang-divider">|</span>}</span>)}</div></div></header>;
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<RedirectRoot />} />
+        <Route element={<Layout />}>
+          <Route path="/:lang" element={<LanguageGuard />}>
+            <Route index element={<Home />} />
+            <Route path="education" element={<Education />} />
+            <Route path="experience" element={<Experience />} />
+            <Route path="beyond" element={<Beyond />} />
+            <Route path="contact" element={<Contact />} />
+          </Route>
+          <Route path="*" element={<NotFound />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
-function Footer({ lang, text }: { lang: Lang; text: SiteContent }) { return <footer className="site-footer"><span>{text.footer.split(' · ')[0]}</span><Link to={pathFor(lang, 'contact') + '#privacy'}>{text.footer.split(' · ')[1]}</Link></footer>; }
-function Layout() { const { lang, text } = useSite(); return <><a className="skip-link" href="#main">{text.skip}</a><Header lang={lang} text={text} /><main id="main"><Outlet /></main><Footer lang={lang} text={text} /></>; }
-function LanguageGuard() { const { lang } = useParams(); return getLang(lang) ? <Outlet /> : <NotFound />; }
-function PageIntro({ label, heading }: { label: string; heading: string }) { return <div className="page-intro reveal"><p className="eyebrow">{label}</p><h1>{heading}</h1></div>; }
-function Home() { const { lang, text } = useSite(); usePageMeta(text.titles.home, text, lang); return <section className="home-page"><div className="home-grid"><div className="home-photo-wrap"><img className="home-photo" src="/photo.jpg" alt={text.home.photoAlt} width="640" height="800" loading="eager" /></div><div className="home-copy reveal"><p className="eyebrow">{text.home.label}</p><h1>{text.home.name.map((part) => <span key={part}>{part}</span>)}</h1><p className="role">{text.home.role}</p><p className="intro">{text.home.intro}</p><div className="button-row"><Link className="button button-dark" to={pathFor(lang, 'experience')}>{text.home.buttons.experience}<ArrowUpRight size={17} /></Link><Link className="button button-light" to={pathFor(lang, 'contact')}>{text.home.buttons.contact}</Link></div></div></div><div className="facts-strip reveal">{text.home.facts.map((fact) => <div key={fact}>{fact}</div>)}</div></section>; }
-function Education() { const { lang, text } = useSite(); usePageMeta(text.titles.education, text, lang); return <section className="page-shell"><PageIntro label={text.education.label} heading={text.education.heading} /><div className="feature-block reveal"><p className="block-kicker">{text.education.kicker}</p><p className="feature-text">{text.education.university}</p></div><p className="secondary-line reveal">{text.education.school}</p><div className="section-heading reveal"><h2>{text.education.subjectsHeading}</h2></div><div className="subject-grid">{text.education.subjects.map((subject, index) => <article className="subject-card reveal" key={subject.title}><span className="card-number">0{index + 1}</span><h3>{subject.title}</h3><p>{subject.text}</p></article>)}</div></section>; }
-function Experience() { const { lang, text } = useSite(); usePageMeta(text.titles.experience, text, lang); return <section className="page-shell"><PageIntro label={text.experience.label} heading={text.experience.heading} /><div className="experience-layout"><article className="work-block reveal"><h2>{text.experience.workHeading}</h2><h3>{text.experience.job}</h3><ul>{text.experience.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul></article><div className="side-stack"><article className="project-card reveal"><p className="block-kicker">{text.experience.projectsHeading}</p><h2>{text.experience.projectName}</h2><p className="project-meta">{text.experience.projectMeta}</p><p className="project-role">{text.experience.role}</p><p>{text.experience.text}</p><div className="tags">{text.experience.tags.map((tag) => <span key={tag}>{tag}</span>)}</div><a className="text-link" href={text.experience.linkUrl} target="_blank" rel="noopener noreferrer">{text.experience.link}<ArrowUpRight size={16} /></a></article><article className="certificate reveal"><p className="block-kicker">{text.experience.certHeading}</p><p>{text.experience.cert}</p></article></div></div></section>; }
-function Beyond() { const { lang, text } = useSite(); usePageMeta(text.titles.beyond, text, lang); return <section className="page-shell"><PageIntro label={text.beyond.label} heading={text.beyond.heading} /><div className="beyond-grid"><article className="beyond-card reveal"><p className="block-kicker">01</p><h2>{text.beyond.hobbiesHeading}</h2><div className="hobby-list">{text.beyond.hobbies.map((hobby) => <span key={hobby}>{hobby}</span>)}</div></article><article className="beyond-card reveal"><p className="block-kicker">02</p><h2>{text.beyond.activitiesHeading}</h2><p>{text.beyond.activities}</p></article><article className="beyond-card wide reveal"><p className="block-kicker">03</p><h2>{text.beyond.plansHeading}</h2><p>{text.beyond.plans}</p></article></div></section>; }
-function Contact() { const { lang, text } = useSite(); usePageMeta(text.titles.contact, text, lang); const [name, setName] = useState(''); const [message, setMessage] = useState(''); const [errors, setErrors] = useState({ name: false, message: false }); const submit = (event: FormEvent) => { event.preventDefault(); const next = { name: !name.trim(), message: message.trim().length < 10 }; setErrors(next); if (!next.name && !next.message) window.location.href = `mailto:tsuk111akari@gmail.com?subject=${encodeURIComponent(text.contact.mailSubject)}&body=${encodeURIComponent(`${name.trim()}\n\n${message.trim()}`)}`; }; return <section className="page-shell"><PageIntro label={text.contact.label} heading={text.contact.heading} /><div className="contact-layout"><div className="contact-details reveal"><p className="intro">{text.contact.intro}</p><div className="contact-links">{text.contact.links.map((item) => <a key={item.label} href={item.href} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined}><span>{item.label}</span><strong>{item.text}</strong><ArrowUpRight size={16} /></a>)}</div></div><form className="contact-form reveal" onSubmit={submit} noValidate><h2>{text.contact.form.heading}</h2><label htmlFor="name">{text.contact.form.name}</label><input id="name" value={name} onChange={(e) => setName(e.target.value)} aria-invalid={errors.name} aria-describedby={errors.name ? 'name-error' : undefined} />{errors.name && <p className="form-error" id="name-error">{text.contact.errors.name}</p>}<label htmlFor="message">{text.contact.form.message}</label><textarea id="message" rows={5} value={message} onChange={(e) => setMessage(e.target.value)} aria-invalid={errors.message} aria-describedby={errors.message ? 'message-error' : undefined} />{errors.message && <p className="form-error" id="message-error">{text.contact.errors.message}</p>}<button className="button button-dark submit-button" type="submit">{text.contact.form.submit}<ArrowUpRight size={17} /></button><p className="form-hint">{text.contact.form.hint}</p></form></div><section className="privacy-section reveal" id="privacy"><p className="block-kicker">{text.contact.privacyHeading}</p><p>{text.contact.privacy}</p></section></section>; }
-function NotFound() { const { text } = useSite(); usePageMeta(text.titles.notFound, text, 'en'); return <section className="not-found"><p className="eyebrow">404</p>{languages.map((language) => <div className="not-found-language" key={language}><h1>{content[language].notFound.heading}</h1><Link className="text-link" to={pathFor(language, '')}>{content[language].notFound.link}<ArrowUpRight size={16} /></Link></div>)}</section>; }
-function RedirectRoot() { let saved: Lang | null = null; try { saved = getLang(localStorage.getItem('lang') ?? undefined); } catch { saved = null; } return <Navigate to={`/${saved ?? 'en'}`} replace />; }
-function App() { return <BrowserRouter><Routes><Route path="/" element={<RedirectRoot />} /><Route element={<Layout />}><Route path="/:lang" element={<LanguageGuard />}><Route index element={<Home />} /><Route path="education" element={<Education />} /><Route path="experience" element={<Experience />} /><Route path="beyond" element={<Beyond />} /><Route path="contact" element={<Contact />} /></Route><Route path="*" element={<NotFound />} /></Route></Routes></BrowserRouter>; }
 export default App;
