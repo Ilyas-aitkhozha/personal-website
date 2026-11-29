@@ -168,18 +168,45 @@ test.describe('Desktop 1280x720', () => {
     await page.keyboard.press('Tab');
     await expect(page.locator(':focus')).toHaveClass(/skip-link/);
     const seen: string[] = [];
-    for (let i = 0; i < 30; i++) {
+    for (let i = 0; i < 40; i++) {
       await page.keyboard.press('Tab');
       const info = await page.evaluate(() => {
         const el = document.activeElement as HTMLElement;
+        if (el === document.body) return null; // focus left the page: whole cycle done
         const s = getComputedStyle(el);
         return { tag: el.tagName, text: (el.textContent || el.id).trim().slice(0, 20), outline: s.outlineStyle !== 'none' && s.outlineWidth !== '0px' };
       });
+      if (!info) break;
       expect(info.outline, `visible focus on ${info.tag} ${info.text}`).toBe(true);
       seen.push(info.tag + ':' + info.text);
     }
+    expect(seen.length).toBeGreaterThan(10);
     expect(seen.some((s) => s.startsWith('INPUT'))).toBe(true);
     expect(seen.some((s) => s.startsWith('TEXTAREA'))).toBe(true);
+  });
+
+
+  test('TC-16 (DD-02) Back button returns to the previous language', async ({ page }) => {
+    await page.goto('/en/education');
+    await page.getByRole('button', { name: 'ҚАЗ' }).click();
+    await expect(page).toHaveURL('/kk/education');
+    await page.goBack();
+    await expect(page).toHaveURL('/en/education');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  });
+
+  test('TC-17 (AC-13, AC-14) 404 page has one h1 and marks the language of each block', async ({ page }) => {
+    await page.goto('/abc');
+    await expect(page.locator('h1')).toHaveCount(1);
+    for (const lang of langs) await expect(page.locator(`.not-found-language[lang="${lang}"]`)).toHaveCount(1);
+  });
+
+  test('TC-18 (AC-12, AC-13) navigation and language switcher are labelled for screen readers', async ({ page }) => {
+    await page.goto('/ru/beyond');
+    await expect(page.getByRole('navigation', { name: 'Основное меню' })).toBeVisible();
+    await expect(page.getByRole('group', { name: 'Язык' })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'РУС' })).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.getByRole('button', { name: 'ҚАЗ' })).toHaveAttribute('lang', 'kk');
   });
 
   for (const lang of langs) {

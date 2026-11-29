@@ -9,9 +9,13 @@ export function NotFound() {
   return (
     <section className="not-found">
       <p className="eyebrow">404</p>
-      {languages.map((language) => (
-        <div className="not-found-language" key={language}>
-          <h1>{content[language].notFound.heading}</h1>
+      {languages.map((language, index) => (
+        <div className="not-found-language" key={language} lang={language}>
+          {index === 0 ? (
+            <h1>{content[language].notFound.heading}</h1>
+          ) : (
+            <h2>{content[language].notFound.heading}</h2>
+          )}
           <Link className="text-link" to={pathFor(language, '')}>
             {content[language].notFound.link}
             <ArrowUpRight size={16} />

@@ -39,7 +39,7 @@ export function Header({ lang, text }: Props) {
         >
           {open ? <X size={22} /> : <Menu size={22} />}
         </button>
-        <nav className={open ? 'main-nav is-open' : 'main-nav'} aria-label={text.nav.home}>
+        <nav className={open ? 'main-nav is-open' : 'main-nav'} aria-label={text.navLabel}>
           {links.map((link) => {
             const active = location.pathname === pathFor(lang, link.to);
             return (

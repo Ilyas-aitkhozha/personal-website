@@ -16,21 +16,23 @@ export function LanguageSwitcher({ lang, text, onChange }: Props) {
     }
     const parts = location.pathname.split('/');
     parts[1] = next;
-    navigate(parts.join('/') || `/${next}`, { replace: true });
+    navigate(parts.join('/') || `/${next}`);
     onChange();
   };
 
   return (
-    <div className="language-switcher" aria-label={text.langLabel}>
+    <div className="language-switcher" role="group" aria-label={text.langLabel}>
       {languages.map((option, index) => (
         <span key={option}>
           <button
             className={lang === option ? 'lang-button selected' : 'lang-button'}
+            lang={option}
+            aria-pressed={lang === option}
             onClick={() => changeLanguage(option)}
           >
             {text.languageOptions[option]}
           </button>
-          {index < languages.length - 1 && <span className="lang-divider">|</span>}
+          {index < languages.length - 1 && <span className="lang-divider" aria-hidden="true">|</span>}
         </span>
       ))}
     </div>

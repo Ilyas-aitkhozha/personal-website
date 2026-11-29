@@ -2,7 +2,7 @@ import type { SiteContent } from './types';
 
 export const en: SiteContent = {
   nav: { home: 'Home', education: 'Education', experience: 'Experience', beyond: 'Beyond Study', contact: 'Contact' },
-  langLabel: 'Language', languageOptions: { kk: 'ҚАЗ', ru: 'РУС', en: 'ENG' }, skip: 'Skip to content', menuOpen: 'Open menu', menuClose: 'Close menu', footer: '© 2026 Ilyas Aitkhozha · Privacy', noscript: 'This website needs JavaScript.',
+  navLabel: 'Main navigation', langLabel: 'Language', languageOptions: { kk: 'ҚАЗ', ru: 'РУС', en: 'ENG' }, skip: 'Skip to content', menuOpen: 'Open menu', menuClose: 'Close menu', footer: '© 2026 Ilyas Aitkhozha · Privacy', noscript: 'This website needs JavaScript.',
   meta: { description: 'Personal website of Ilyas Aitkhozha, Information Systems student at KBTU and future Data Scientist.' },
   titles: { home: 'Home', education: 'Education', experience: 'Experience & Projects', beyond: 'Beyond Study', contact: 'Contact', notFound: 'Page not found' },
   home: { label: 'Information Systems · KBTU', name: ['Ilyas', 'Aitkhozha'], role: 'Third-year student. Future Data Scientist.', intro: 'I study Information Systems at Kazakh-British Technical University in Almaty and work with data: SQL, Python and machine learning. I have worked as an Expert Data Miner at Kazakhtelecom and built the AI part of a candidate-scoring system at the Decentrathon 5.0 hackathon.', buttons: { experience: 'See experience', contact: 'Contact me' }, facts: ['Now — KBTU, 3rd year', 'Last role — Kazakhtelecom', 'Focus — ML, statistics, SQL'], photoAlt: 'Ilyas Aitkhozha outdoors in a park, wearing a dark navy sweatshirt' },
