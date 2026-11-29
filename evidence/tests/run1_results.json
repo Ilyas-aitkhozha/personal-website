@@ -1,0 +1,967 @@
+{
+  "config": {
+    "argv": [
+      "/opt/node22/bin/node",
+      "/home/claude/site/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/home/claude/site/playwright.config.ts",
+    "rootDir": "/home/claude/site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/claude/site/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/claude/site/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/claude/site/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/home/claude/site/tests",
+        "snapshotDir": "/home/claude/site/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:4180",
+          "launchOptions": {
+            "executablePath": "/usr/bin/google-chrome"
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidence/tests/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run build && npx vite preview --port 4180 --strictPort",
+      "url": "http://localhost:4180/en",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "site.spec.ts",
+      "file": "site.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Desktop 1280x720",
+          "file": "site.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-01 (AC-01) Home shows name, photo, role and menu without scrolling",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 677,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:30.905Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-5c997368af9983fbe467",
+              "file": "site.spec.ts",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "TC-02 (AC-02) menu links open the matching page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 720,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:32.332Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-6dad478c0418ac83eb79",
+              "file": "site.spec.ts",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "TC-03 (AC-03) switching language keeps the page and changes text, title and lang",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 533,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:33.084Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-2aeaa210e95c1d8c8123",
+              "file": "site.spec.ts",
+              "line": 42,
+              "column": 3
+            },
+            {
+              "title": "TC-04 (AC-04) \"/\" opens the last chosen language, otherwise English",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 406,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:33.625Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-73c2c87ad797bbaf573e",
+              "file": "site.spec.ts",
+              "line": 61,
+              "column": 3
+            },
+            {
+              "title": "TC-05 (AC-05) Education content [kk]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 227,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:34.052Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-a035d6aa52cf78fc8556",
+              "file": "site.spec.ts",
+              "line": 70,
+              "column": 5
+            },
+            {
+              "title": "TC-05 (AC-05) Education content [ru]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 243,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:34.289Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-b94ec52c957640fda38d",
+              "file": "site.spec.ts",
+              "line": 70,
+              "column": 5
+            },
+            {
+              "title": "TC-05 (AC-05) Education content [en]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 237,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:34.547Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-1863ae5fd97c7cd6c0ec",
+              "file": "site.spec.ts",
+              "line": 70,
+              "column": 5
+            },
+            {
+              "title": "TC-06 (AC-06) Experience shows job with dates, project with role and link, course",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 259,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:34.809Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-36878cf8f63d146fe53e",
+              "file": "site.spec.ts",
+              "line": 83,
+              "column": 3
+            },
+            {
+              "title": "TC-07 (AC-07) external links open in a new tab with noopener noreferrer",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 364,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:35.081Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-439b4710390dd6d46d25",
+              "file": "site.spec.ts",
+              "line": 95,
+              "column": 3
+            },
+            {
+              "title": "TC-08 (AC-08) Contact shows Telegram, e-mail, GitHub and privacy statement",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 238,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:35.463Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-8403e4bc97320d8bedc8",
+              "file": "site.spec.ts",
+              "line": 108,
+              "column": 3
+            },
+            {
+              "title": "TC-09 (AC-09) invalid form shows errors in the current language and opens nothing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2334,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:35.724Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-863925011426e90a4d52",
+              "file": "site.spec.ts",
+              "line": 116,
+              "column": 3
+            },
+            {
+              "title": "TC-10a (AC-10, automated part) valid input passes validation and builds the mailto link",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1239,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:38.080Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-344f95e116a1faf1b34d",
+              "file": "site.spec.ts",
+              "line": 134,
+              "column": 3
+            },
+            {
+              "title": "TC-13 (AC-13) page language and photo alt text",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 477,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:39.341Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-fc6b2033560b9ed8d2fa",
+              "file": "site.spec.ts",
+              "line": 147,
+              "column": 3
+            },
+            {
+              "title": "TC-14 (AC-14) unknown path /abc shows the 404 page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 214,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:39.830Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-4dc6c383bac568bad31c",
+              "file": "site.spec.ts",
+              "line": 157,
+              "column": 5
+            },
+            {
+              "title": "TC-14 (AC-14) unknown path /xx/contact shows the 404 page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 223,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:40.056Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-37945e2e5ccd9f6f5356",
+              "file": "site.spec.ts",
+              "line": 157,
+              "column": 5
+            },
+            {
+              "title": "TC-14 (AC-14) unknown path /en/unknown shows the 404 page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 274,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:40.289Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-6c13465751f888943424",
+              "file": "site.spec.ts",
+              "line": 157,
+              "column": 5
+            },
+            {
+              "title": "TC-12a (AC-12, automated part) keyboard: skip link first, all controls focusable with visible outline",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 341,
+                      "error": {
+                        "message": "Error: visible focus on BODY Бұл сайтқа JavaScrip\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: visible focus on BODY Бұл сайтқа JavaScrip\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at /home/claude/site/tests/site.spec.ts:178:73",
+                        "location": {
+                          "file": "/home/claude/site/tests/site.spec.ts",
+                          "column": 73,
+                          "line": 178
+                        },
+                        "snippet": " \u001b[90m 176 |\u001b[39m         \u001b[36mreturn\u001b[39m { tag\u001b[33m:\u001b[39m el\u001b[33m.\u001b[39mtagName\u001b[33m,\u001b[39m text\u001b[33m:\u001b[39m (el\u001b[33m.\u001b[39mtextContent \u001b[33m||\u001b[39m el\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mtrim()\u001b[33m.\u001b[39mslice(\u001b[35m0\u001b[39m\u001b[33m,\u001b[39m \u001b[35m20\u001b[39m)\u001b[33m,\u001b[39m outline\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39moutlineStyle \u001b[33m!==\u001b[39m \u001b[32m'none'\u001b[39m \u001b[33m&&\u001b[39m s\u001b[33m.\u001b[39moutlineWidth \u001b[33m!==\u001b[39m \u001b[32m'0px'\u001b[39m }\u001b[33m;\u001b[39m\n \u001b[90m 177 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 178 |\u001b[39m       expect(info\u001b[33m.\u001b[39moutline\u001b[33m,\u001b[39m \u001b[32m`visible focus on ${info.tag} ${info.text}`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 179 |\u001b[39m       seen\u001b[33m.\u001b[39mpush(info\u001b[33m.\u001b[39mtag \u001b[33m+\u001b[39m \u001b[32m':'\u001b[39m \u001b[33m+\u001b[39m info\u001b[33m.\u001b[39mtext)\u001b[33m;\u001b[39m\n \u001b[90m 180 |\u001b[39m     }\n \u001b[90m 181 |\u001b[39m     expect(seen\u001b[33m.\u001b[39msome((s) \u001b[33m=>\u001b[39m s\u001b[33m.\u001b[39mstartsWith(\u001b[32m'INPUT'\u001b[39m)))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/site/tests/site.spec.ts",
+                            "column": 73,
+                            "line": 178
+                          },
+                          "message": "Error: visible focus on BODY Бұл сайтқа JavaScrip\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  176 |         return { tag: el.tagName, text: (el.textContent || el.id).trim().slice(0, 20), outline: s.outlineStyle !== 'none' && s.outlineWidth !== '0px' };\n  177 |       });\n> 178 |       expect(info.outline, `visible focus on ${info.tag} ${info.text}`).toBe(true);\n      |                                                                         ^\n  179 |       seen.push(info.tag + ':' + info.text);\n  180 |     }\n  181 |     expect(seen.some((s) => s.startsWith('INPUT'))).toBe(true);\n    at /home/claude/site/tests/site.spec.ts:178:73"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:40.581Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/site/test-results/site-Desktop-1280x720-TC-1-25100-usable-with-visible-outline/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/site/tests/site.spec.ts",
+                        "column": 73,
+                        "line": 178
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-9c3c50671fcf28c410d6",
+              "file": "site.spec.ts",
+              "line": 166,
+              "column": 3
+            },
+            {
+              "title": "A11Y axe-core WCAG 2.1 A/AA scan, all pages [kk]",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8045,
+                      "error": {
+                        "message": "Error: kk: color-contrast (serious) x4\nkk/education: color-contrast (serious) x4\nkk/experience: color-contrast (serious) x4\nkk/beyond: color-contrast (serious) x4\nkk/contact: color-contrast (serious) x8\nkk/__missing: color-contrast (serious) x4\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"kk: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/education: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/experience: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/beyond: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/contact: color-contrast (serious) x8\",\u001b[39m\n\u001b[31m+   \"kk/__missing: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: kk: color-contrast (serious) x4\nkk/education: color-contrast (serious) x4\nkk/experience: color-contrast (serious) x4\nkk/beyond: color-contrast (serious) x4\nkk/contact: color-contrast (serious) x8\nkk/__missing: color-contrast (serious) x4\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"kk: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/education: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/experience: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/beyond: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/contact: color-contrast (serious) x8\",\u001b[39m\n\u001b[31m+   \"kk/__missing: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /home/claude/site/tests/site.spec.ts:194:45",
+                        "location": {
+                          "file": "/home/claude/site/tests/site.spec.ts",
+                          "column": 45,
+                          "line": 194
+                        },
+                        "snippet": " \u001b[90m 192 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m v \u001b[36mof\u001b[39m res\u001b[33m.\u001b[39mviolations) problems\u001b[33m.\u001b[39mpush(\u001b[32m`${lang}${p}: ${v.id} (${v.impact}) x${v.nodes.length}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 193 |\u001b[39m       }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 194 |\u001b[39m       expect(problems\u001b[33m,\u001b[39m problems\u001b[33m.\u001b[39mjoin(\u001b[32m'\\n'\u001b[39m))\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 195 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 196 |\u001b[39m   }\n \u001b[90m 197 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/site/tests/site.spec.ts",
+                            "column": 45,
+                            "line": 194
+                          },
+                          "message": "Error: kk: color-contrast (serious) x4\nkk/education: color-contrast (serious) x4\nkk/experience: color-contrast (serious) x4\nkk/beyond: color-contrast (serious) x4\nkk/contact: color-contrast (serious) x8\nkk/__missing: color-contrast (serious) x4\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"kk: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/education: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/experience: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/beyond: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"kk/contact: color-contrast (serious) x8\",\u001b[39m\n\u001b[31m+   \"kk/__missing: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  192 |         for (const v of res.violations) problems.push(`${lang}${p}: ${v.id} (${v.impact}) x${v.nodes.length}`);\n  193 |       }\n> 194 |       expect(problems, problems.join('\\n')).toEqual([]);\n      |                                             ^\n  195 |     });\n  196 |   }\n  197 | });\n    at /home/claude/site/tests/site.spec.ts:194:45"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:41.486Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/site/test-results/site-Desktop-1280x720-A11Y-b6241-2-1-A-AA-scan-all-pages-kk-/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/site/tests/site.spec.ts",
+                        "column": 45,
+                        "line": 194
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-5924b8fd4f435c0a8c80",
+              "file": "site.spec.ts",
+              "line": 186,
+              "column": 5
+            },
+            {
+              "title": "A11Y axe-core WCAG 2.1 A/AA scan, all pages [ru]",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7973,
+                      "error": {
+                        "message": "Error: ru: color-contrast (serious) x4\nru/education: color-contrast (serious) x4\nru/experience: color-contrast (serious) x4\nru/beyond: color-contrast (serious) x4\nru/contact: color-contrast (serious) x8\nru/__missing: color-contrast (serious) x4\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ru: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/education: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/experience: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/beyond: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/contact: color-contrast (serious) x8\",\u001b[39m\n\u001b[31m+   \"ru/__missing: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: ru: color-contrast (serious) x4\nru/education: color-contrast (serious) x4\nru/experience: color-contrast (serious) x4\nru/beyond: color-contrast (serious) x4\nru/contact: color-contrast (serious) x8\nru/__missing: color-contrast (serious) x4\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ru: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/education: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/experience: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/beyond: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/contact: color-contrast (serious) x8\",\u001b[39m\n\u001b[31m+   \"ru/__missing: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /home/claude/site/tests/site.spec.ts:194:45",
+                        "location": {
+                          "file": "/home/claude/site/tests/site.spec.ts",
+                          "column": 45,
+                          "line": 194
+                        },
+                        "snippet": " \u001b[90m 192 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m v \u001b[36mof\u001b[39m res\u001b[33m.\u001b[39mviolations) problems\u001b[33m.\u001b[39mpush(\u001b[32m`${lang}${p}: ${v.id} (${v.impact}) x${v.nodes.length}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 193 |\u001b[39m       }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 194 |\u001b[39m       expect(problems\u001b[33m,\u001b[39m problems\u001b[33m.\u001b[39mjoin(\u001b[32m'\\n'\u001b[39m))\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 195 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 196 |\u001b[39m   }\n \u001b[90m 197 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/site/tests/site.spec.ts",
+                            "column": 45,
+                            "line": 194
+                          },
+                          "message": "Error: ru: color-contrast (serious) x4\nru/education: color-contrast (serious) x4\nru/experience: color-contrast (serious) x4\nru/beyond: color-contrast (serious) x4\nru/contact: color-contrast (serious) x8\nru/__missing: color-contrast (serious) x4\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ru: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/education: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/experience: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/beyond: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"ru/contact: color-contrast (serious) x8\",\u001b[39m\n\u001b[31m+   \"ru/__missing: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  192 |         for (const v of res.violations) problems.push(`${lang}${p}: ${v.id} (${v.impact}) x${v.nodes.length}`);\n  193 |       }\n> 194 |       expect(problems, problems.join('\\n')).toEqual([]);\n      |                                             ^\n  195 |     });\n  196 |   }\n  197 | });\n    at /home/claude/site/tests/site.spec.ts:194:45"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:50.355Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/site/test-results/site-Desktop-1280x720-A11Y-b72ca-2-1-A-AA-scan-all-pages-ru-/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/site/tests/site.spec.ts",
+                        "column": 45,
+                        "line": 194
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-d3fffcb4ccd0b99bde49",
+              "file": "site.spec.ts",
+              "line": 186,
+              "column": 5
+            },
+            {
+              "title": "A11Y axe-core WCAG 2.1 A/AA scan, all pages [en]",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8080,
+                      "error": {
+                        "message": "Error: en: color-contrast (serious) x4\nen/education: color-contrast (serious) x4\nen/experience: color-contrast (serious) x4\nen/beyond: color-contrast (serious) x4\nen/contact: color-contrast (serious) x8\nen/__missing: color-contrast (serious) x4\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"en: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/education: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/experience: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/beyond: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/contact: color-contrast (serious) x8\",\u001b[39m\n\u001b[31m+   \"en/__missing: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: en: color-contrast (serious) x4\nen/education: color-contrast (serious) x4\nen/experience: color-contrast (serious) x4\nen/beyond: color-contrast (serious) x4\nen/contact: color-contrast (serious) x8\nen/__missing: color-contrast (serious) x4\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"en: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/education: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/experience: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/beyond: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/contact: color-contrast (serious) x8\",\u001b[39m\n\u001b[31m+   \"en/__missing: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /home/claude/site/tests/site.spec.ts:194:45",
+                        "location": {
+                          "file": "/home/claude/site/tests/site.spec.ts",
+                          "column": 45,
+                          "line": 194
+                        },
+                        "snippet": " \u001b[90m 192 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m v \u001b[36mof\u001b[39m res\u001b[33m.\u001b[39mviolations) problems\u001b[33m.\u001b[39mpush(\u001b[32m`${lang}${p}: ${v.id} (${v.impact}) x${v.nodes.length}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 193 |\u001b[39m       }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 194 |\u001b[39m       expect(problems\u001b[33m,\u001b[39m problems\u001b[33m.\u001b[39mjoin(\u001b[32m'\\n'\u001b[39m))\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 195 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 196 |\u001b[39m   }\n \u001b[90m 197 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/site/tests/site.spec.ts",
+                            "column": 45,
+                            "line": 194
+                          },
+                          "message": "Error: en: color-contrast (serious) x4\nen/education: color-contrast (serious) x4\nen/experience: color-contrast (serious) x4\nen/beyond: color-contrast (serious) x4\nen/contact: color-contrast (serious) x8\nen/__missing: color-contrast (serious) x4\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"en: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/education: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/experience: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/beyond: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+   \"en/contact: color-contrast (serious) x8\",\u001b[39m\n\u001b[31m+   \"en/__missing: color-contrast (serious) x4\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  192 |         for (const v of res.violations) problems.push(`${lang}${p}: ${v.id} (${v.impact}) x${v.nodes.length}`);\n  193 |       }\n> 194 |       expect(problems, problems.join('\\n')).toEqual([]);\n      |                                             ^\n  195 |     });\n  196 |   }\n  197 | });\n    at /home/claude/site/tests/site.spec.ts:194:45"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:52:59.111Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/site/test-results/site-Desktop-1280x720-A11Y-ac57e-2-1-A-AA-scan-all-pages-en-/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/site/tests/site.spec.ts",
+                        "column": 45,
+                        "line": 194
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-7aab550faffae98e35de",
+              "file": "site.spec.ts",
+              "line": 186,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "Mobile 375x812",
+          "file": "site.spec.ts",
+          "line": 199,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-11 (AC-11) no horizontal scroll, body text >= 16px, menu button works",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1312,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-29T11:53:07.945Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-d23a65132b3f5201475f",
+              "file": "site.spec.ts",
+              "line": 202,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-29T11:52:26.353Z",
+    "duration": 43253.865000000005,
+    "expected": 17,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

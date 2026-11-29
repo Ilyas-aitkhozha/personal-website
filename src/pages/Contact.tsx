@@ -3,9 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { useSite } from '@/i18n';
 import { usePageMeta } from '@/hooks/usePageMeta';
 import { PageIntro } from '@/components/PageIntro';
-
-const EMAIL = 'tsuk111akari@gmail.com';
-const MIN_MESSAGE_LENGTH = 10;
+import { buildMailto, validateContact } from '@/lib/mailto';
 
 export function Contact() {
   const { lang, text } = useSite();
@@ -17,12 +15,10 @@ export function Contact() {
 
   const submit = (event: FormEvent) => {
     event.preventDefault();
-    const next = { name: !name.trim(), message: message.trim().length < MIN_MESSAGE_LENGTH };
+    const next = validateContact(name, message);
     setErrors(next);
     if (!next.name && !next.message) {
-      const subject = encodeURIComponent(c.mailSubject);
-      const body = encodeURIComponent(`${name.trim()}\n\n${message.trim()}`);
-      window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
+      window.location.href = buildMailto(c.mailSubject, name, message);
     }
   };
 
