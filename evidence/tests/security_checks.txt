@@ -1,0 +1,25 @@
+## 2026-12-01T09:57:33+05:00 security checks (commit 409452e)
+### npm audit --omit=dev (shipped dependencies)
+found 0 vulnerabilities
+### npm audit (including dev tools, not shipped) - BEFORE npm audit fix
+@eslint/plugin-kit  <=0.3.3
+@eslint/plugin-kit is vulnerable to Regular Expression Denial of Service attacks through ConfigCommentParser - https://github.com/advisories/GHSA-xffm-g5w8-qvg7
+fix available via `npm audit fix`
+node_modules/@eslint/plugin-kit
+@humanfs/node  <0.16.8
+Severity: moderate
+humanfs: Recursive copy follows symlinked files and copies data from outside the source tree - https://github.com/advisories/GHSA-p498-v437-472g
+fix available via `npm audit fix`
+### secret scan of all commits (patterns: private keys, API keys, tokens, passwords)
+matches: 0
+### .env files in history
+0
+### user input inserted as HTML (dangerouslySetInnerHTML / innerHTML)
+0
+### production bundle size
+215337	dist/assets/index-Lo8B5hF_.js
+16039	dist/assets/index-pHIaOfne.css
+225817	dist/photo.jpg
+total js+css+photo bytes: 457193
+### npm audit after two runs of 'npm audit fix' (non-breaking updates of dev tools)
+found 0 vulnerabilities

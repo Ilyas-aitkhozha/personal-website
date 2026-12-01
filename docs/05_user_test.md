@@ -1,7 +1,7 @@
 # User test with another person (T6)
 
-- Tester: one other person, not the author (relation: TO CONFIRM, e.g. friend); answers relayed by the author on 1 December 2026
-- Date / device / browser: test done before 1 December 2026 09:50 on the public site; device: TO CONFIRM
+- Tester: a friend of the author (not a developer, not a course member); answers relayed by the author on 1 December 2026
+- Date / device / browser: test done before 1 December 2026 09:50 on the public site; device not recorded
 - Method: tester uses the public site https://24b031612.freedev.app on their own phone, thinks aloud; the author only watches and writes notes, no hints.
 
 ## Tasks
