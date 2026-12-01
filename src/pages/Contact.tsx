@@ -17,7 +17,9 @@ export function Contact() {
     event.preventDefault();
     const next = validateContact(name, message);
     setErrors(next);
-    if (!next.name && !next.message) {
+    if (next.name || next.message) {
+      document.getElementById(next.name ? 'name' : 'message')?.focus();
+    } else {
       window.location.href = buildMailto(c.mailSubject, name, message);
     }
   };
@@ -54,7 +56,7 @@ export function Contact() {
             aria-describedby={errors.name ? 'name-error' : undefined}
           />
           {errors.name && (
-            <p className="form-error" id="name-error">
+            <p className="form-error" id="name-error" role="alert">
               {c.errors.name}
             </p>
           )}
@@ -68,7 +70,7 @@ export function Contact() {
             aria-describedby={errors.message ? 'message-error' : undefined}
           />
           {errors.message && (
-            <p className="form-error" id="message-error">
+            <p className="form-error" id="message-error" role="alert">
               {c.errors.message}
             </p>
           )}

@@ -1,8 +1,27 @@
+# Apache config for the static build on InfinityFree.
+Options -Indexes
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+
 RewriteEngine On
 
+# 1. Always use HTTPS (NFR-05).
 RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ index.html [L]
+# 2. Known client-side routes are served by index.html with status 200.
+RewriteRule ^(kk|ru|en)(/(education|experience|beyond|contact))?/?$ index.html [L]
+
+# 3. Any other path that is not a real file gets a real 404 status (AC-14).
+#    The body is index.html, so React still shows the three-language 404 page.
+ErrorDocument 404 /index.html
+
+# 4. Security headers (review finding F-03).
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+</IfModule>

@@ -2,7 +2,7 @@ export type Subject = { title: string; text: string };
 
 export type SiteContent = {
   nav: { home: string; education: string; experience: string; beyond: string; contact: string };
-  navLabel: string; langLabel: string; languageOptions: { kk: string; ru: string; en: string }; skip: string; menuOpen: string; menuClose: string; footer: string; noscript: string;
+  navLabel: string; langLabel: string; languageOptions: { kk: string; ru: string; en: string }; skip: string; menuOpen: string; menuClose: string; footer: { copyright: string; privacy: string }; 
   meta: { description: string };
   titles: { home: string; education: string; experience: string; beyond: string; contact: string; notFound: string };
   home: { label: string; name: string[]; role: string; intro: string; buttons: { experience: string; contact: string }; facts: string[]; photoAlt: string };

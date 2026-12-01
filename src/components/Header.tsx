@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import type { SiteContent } from '@/content/types';
@@ -10,12 +10,20 @@ type Props = { lang: Lang; text: SiteContent };
 export function Header({ lang, text }: Props) {
   const location = useLocation();
   const [open, setOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
-    const close = (event: KeyboardEvent) => event.key === 'Escape' && setOpen(false);
+    if (!open) return;
+    const close = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      setOpen(false);
+      menuButton.current?.focus();
+    };
     window.addEventListener('keydown', close);
     return () => window.removeEventListener('keydown', close);
-  }, []);
+  }, [open]);
+
+  useEffect(() => setOpen(false), [location.pathname]);
 
   const links = [
     { to: '', label: text.nav.home },
@@ -32,6 +40,7 @@ export function Header({ lang, text }: Props) {
           IA<span>.</span>
         </Link>
         <button
+          ref={menuButton}
           className="menu-button"
           aria-expanded={open}
           aria-label={open ? text.menuClose : text.menuOpen}

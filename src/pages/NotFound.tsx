@@ -1,15 +1,25 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
-import { content, languages, pathFor, useSite } from '@/i18n';
+import { content, getLang, languages, pathFor, type Lang } from '@/i18n';
 import { usePageMeta } from '@/hooks/usePageMeta';
 
+function rememberedLang(): Lang | null {
+  try {
+    return getLang(localStorage.getItem('lang') ?? undefined);
+  } catch {
+    return null;
+  }
+}
+
 export function NotFound() {
-  const { text } = useSite();
-  usePageMeta(text.titles.notFound, text, 'en');
+  const lang: Lang = rememberedLang() ?? 'en';
+  const text = content[lang];
+  const ordered = [lang, ...languages.filter((l) => l !== lang)];
+  usePageMeta(text.titles.notFound, text, lang);
   return (
     <section className="not-found">
       <p className="eyebrow">404</p>
-      {languages.map((language, index) => (
+      {ordered.map((language, index) => (
         <div className="not-found-language" key={language} lang={language}>
           {index === 0 ? (
             <h1>{content[language].notFound.heading}</h1>

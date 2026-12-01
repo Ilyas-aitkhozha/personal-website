@@ -210,6 +210,33 @@ test.describe('Desktop 1280x720', () => {
     await expect(page.getByRole('button', { name: 'ҚАЗ' })).toHaveAttribute('lang', 'kk');
   });
 
+
+  test('TC-19 (E07 F-06) invalid submit focuses the first invalid field and announces the error', async ({ page }) => {
+    await page.goto('/en/contact');
+    await page.locator('form button[type="submit"]').click();
+    await expect(page.locator('#name')).toBeFocused();
+    await expect(page.getByRole('alert').first()).toHaveText('Please enter your name.');
+    await page.locator('#name').fill('Alex');
+    await page.locator('form button[type="submit"]').click();
+    await expect(page.locator('#message')).toBeFocused();
+  });
+
+  test('TC-20 (E07 F-10) footer Privacy link scrolls to the privacy section', async ({ page }) => {
+    await page.goto('/en');
+    await page.locator('footer').getByRole('link', { name: 'Privacy' }).click();
+    await expect(page).toHaveURL('/en/contact#privacy');
+    await expect(page.locator('#privacy')).toBeInViewport();
+  });
+
+  test('TC-21 (E07 F-04) 404 page uses the remembered language for <html lang> and the h1', async ({ page }) => {
+    await page.goto('/ru');
+    await page.getByRole('button', { name: 'РУС' }).click();
+    await page.goto('/abc');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'ru');
+    await expect(page.locator('h1')).toHaveText('Страница не найдена');
+    await expect(page).toHaveTitle('Страница не найдена — Ильяс Айтхожа');
+  });
+
   for (const lang of langs) {
     test(`A11Y axe-core WCAG 2.1 A/AA scan, all pages [${lang}]`, async ({ page }) => {
       const problems: string[] = [];
@@ -245,6 +272,7 @@ test.describe('Mobile 375x812', () => {
     await expect(page.locator('nav.main-nav')).toBeVisible();
     await page.keyboard.press('Escape');
     await expect(page.locator('nav.main-nav')).toBeHidden();
+    await expect(button).toBeFocused(); // E07 F-07: focus returns to the menu button
     await button.click();
     await page.locator('nav.main-nav').getByRole('link', { name: 'Contact' }).click();
     await expect(page).toHaveURL('/en/contact');
