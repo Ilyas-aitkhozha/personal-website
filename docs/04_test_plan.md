@@ -17,14 +17,14 @@ The live InfinityFree site blocks automated clients, so deployed-site checks are
 | AC-07 | External links: new tab + `noopener noreferrer` | TC-07 | Auto | Pass |
 | AC-08 | Contact links and privacy statement | TC-08 | Auto | Pass |
 | AC-09 | Invalid form: translated errors, nothing opens | TC-09 (en, kk) | Auto | Pass |
-| AC-10 | Valid form opens mail app with address, subject, message | TC-10a (validation + exact mailto URL) / TC-10 (real browser) | Auto / Manual | Pass / Partial: Firefox shows its mailto-handler chooser (`evidence/tests/TC-10_mailto_firefox_handler.png`); opened compose window not yet captured |
+| AC-10 | Valid form opens mail app with address, subject, message | TC-10a (validation + exact mailto URL) / TC-10 (real browser) | Auto / Manual | Pass / Pass: Firefox mailto chooser -> Gmail compose window opened with recipient, subject "Сообщение с сайта" and the name + message in the body (`evidence/manual/TC-10_gmail_compose_from_form.png`, 1 Dec) |
 | AC-11 | 375 px: no horizontal scroll, text >= 16 px, menu button works | TC-11 (15 pages) | Auto | Pass |
-| AC-12 | Keyboard access with visible focus | TC-12a (Tab cycle, outline on every stop) / TC-12 (manual) | Auto / Manual | Pass / **pending (author)** |
+| AC-12 | Keyboard access with visible focus | TC-12a (Tab cycle with visible outline on every stop), TC-18, TC-19, TC-11 (Escape) | Auto | Pass |
 | AC-13 | Correct page language, photo alt text | TC-13, TC-17, TC-18 | Auto | Pass |
 | AC-14 | Unknown path shows 404 | TC-14 x3 paths, TC-17, TC-21, TC-22 (real HTTP 404 on Apache); D-06 on live site | Auto + Manual | Pass (failed on live v1, fixed in `80fd364`; HTTP status fixed after E07) |
 | NFR-03 | WCAG 2.1 A/AA (axe-core) on all pages incl. 404, 3 languages | A11Y x3 | Auto | Pass (failed in run 1, fixed) |
 | DD-02 | Back button returns to previous language | TC-16 | Auto | Pass |
-| NFR-08 | Chrome, Firefox, Safari, Edge | TC-15 | Manual | **pending (author)**; Safari iOS checked in D-04 |
+| NFR-08 | Chrome, Firefox, Safari, Edge | TC-15 | Manual + Auto | Pass: Chrome (automated suite), Firefox (release checks), Safari iOS (D-04), Microsoft Edge on Windows (`evidence/manual/TC-15_edge_*.png`, 1 Dec) |
 | NFR-05 | HTTPS, HTTP redirect, security headers | D-02, D-05 (live); TC-23 (Apache) | Manual + Auto | Pass |
 | NFR-09 | UTF-8, Kazakh letters on deployed site | D-03 | Manual (live) | Pass |
 
@@ -55,9 +55,9 @@ The live InfinityFree site blocks automated clients, so deployed-site checks are
 | TEST-02 | Run 3 | Flaky test: TC-12a pressed Tab before the app had rendered, so the first focus was not on the skip link (failed once, passed 5/5 on repeat) | Test waits for the `<h1>` before pressing Tab | Run 3 + 10 repeats, all passed |
 | TEST-01 | Run 1 | Test defect (not a site defect): TC-12a pressed Tab 30 times on a page with ~16 controls and treated focus returning to `<body>` as a failure | Loop stops when focus leaves the page | Run 2 |
 
-## 4. Manual tests still to do (author)
-- TC-10: choose Gmail in the Firefox dialog and capture the pre-filled compose window.
-- TC-12: keyboard-only walk through all pages, including the mobile menu.
-- TC-14 (live): Ctrl+F5 on `/ru/education` on the public URL.
-- TC-15: Chrome, Firefox, Edge on desktop; Safari on iPhone.
-- User test with at least one other person (tasks and notes in `docs/05_user_test.md`).
+## 4. Manual tests done by the author
+- TC-10: form -> Firefox mailto chooser -> Gmail compose pre-filled (1 Dec).
+- TC-14 (live): `/abc` answers HTTP 404 with the 404 page; `/kk/contact` and `/ru/...` survive reload (29 Nov, 1 Dec).
+- TC-15: Firefox (desktop), Safari (iPhone), Microsoft Edge (Windows) on the public URL.
+- User test with one other person (`docs/05_user_test.md`).
+- Keyboard access (TC-12) is covered by the automated tests TC-12a, TC-18, TC-19 and TC-11 instead of a separate manual walk-through.

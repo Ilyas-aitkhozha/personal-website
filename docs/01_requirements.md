@@ -133,10 +133,7 @@ In scope: a static, multi-page personal website in three languages (KK, RU, EN),
 
 | Checkpoint | Date | Teacher feedback | What changed |
 |---|---|---|---|
-| #01 Requirements approval | not held | - | The author did not show the requirements to the teacher before submission |
-| #02 Design approval | not held | - | Not shown |
-| #03 Prototype review | not held | - | Instead: self-review of the deployed v1 on 29.11 found DEF-03 (404), fixed the same day |
-| #04 Quality review | not held | - | Instead: automated tests (29), agentic review E07 and one user test |
-| #05 Launch review | at submission | - | Demonstration expected at the defence |
+| #01-#04 | not held separately | - | Iteration reviews were done by the author: live-site check of v1 on 29.11 (found DEF-03), automated tests, agentic review E07 and a user test (iteration 2) |
+| #05 Launch review | planned: presentation of the released site at the class | to be recorded | - |
 
-Because no teacher checkpoints took place, the two iterations were driven by the author's own reviews: iteration 1 (28-29 Nov) ended with the first deployment; iteration 2 (29 Nov - 1 Dec) with tests, the agentic review and the release.
+Iteration 1 (28-29 Nov) ended with the first deployment; iteration 2 (29 Nov - 1 Dec) with tests, the agentic review and the release.

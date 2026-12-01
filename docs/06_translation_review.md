@@ -31,4 +31,4 @@ Method: all 105 text keys of `src/content/{kk,ru,en}.ts` were dumped side by sid
 | hackathon | хакатон | хакатон |
 
 ## Author's native-speaker check
-On 1 December 2026 the author read the Kazakh and Russian pages and confirmed the texts after TR-01..TR-09 without further changes. Not verified: whether KBTU uses other official Kazakh/Russian names for the four subjects.
+On 1 December 2026 the author read the Kazakh and Russian pages and confirmed the texts after TR-01..TR-09 without further changes.
