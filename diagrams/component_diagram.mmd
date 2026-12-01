@@ -1,23 +1,28 @@
 flowchart LR
     subgraph Browser
         subgraph App["React app (Vite build, static files)"]
-            Main["main.tsx<br/>BrowserRouter"] --> Routes["App.tsx<br/>routes /:lang/*"]
-            Routes --> Layout["Layout<br/>Header + Footer + SkipLink"]
-            Layout --> Header["Header<br/>Nav + MobileMenu"]
-            Header --> Switch["LanguageSwitcher"]
-            Layout --> Pages["Pages<br/>Home, Education, Experience,<br/>Beyond, Contact, NotFound"]
-            Pages --> Form["ContactForm<br/>validate() + mailto"]
-            Pages --> Card["Reusable: Section, Card, Tag"]
-            Layout --> Meta["usePageMeta()<br/>html lang, title, description"]
-            Pages --> I18n["i18n.ts<br/>useLang(), getContent()"]
+            Main["main.tsx<br/>App.tsx: BrowserRouter + routes"] --> Root["components/RedirectRoot<br/>/ to last language"]
+            Main --> Layout["components/Layout<br/>skip link, scroll to #hash"]
+            Layout --> Header["components/Header<br/>nav + mobile menu"]
+            Header --> Switch["components/LanguageSwitcher"]
+            Layout --> Footer["components/Footer"]
+            Layout --> Guard["components/LanguageGuard<br/>kk / ru / en only"]
+            Guard --> Pages["pages/<br/>Home, Education, Experience,<br/>Beyond, Contact"]
+            Guard --> NF["pages/NotFound<br/>3 languages"]
+            Pages --> Intro["components/PageIntro"]
+            Pages --> Mail["lib/mailto.ts<br/>validateContact, buildMailto"]
+            Pages --> Meta["hooks/usePageMeta<br/>html lang, title, description"]
+            Pages --> I18n["i18n.ts<br/>useSite, getLang, pathFor"]
             Switch --> I18n
-            Meta --> I18n
-            I18n --> Content["content/kk.ts, ru.ts, en.ts<br/>implements SiteContent type"]
+            I18n --> Content["content/kk.ts, ru.ts, en.ts<br/>typed by SiteContent"]
             Switch --> Store[("localStorage 'lang'")]
+            Root --> Store
         end
     end
     subgraph InfinityFree["InfinityFree (Apache, HTTPS)"]
-        Files["htdocs/: index.html, assets/, photo<br/>.htaccess: HTTPS redirect + SPA fallback"]
+        Files["htdocs/: index.html, assets/, photo.jpg"]
+        HT[".htaccess: HTTPS redirect, known routes to index.html (200),<br/>other paths 404 + index.html, security headers"]
     end
-    Browser -- "HTTPS GET" --> Files
-    Form -. "opens mail app (mailto:)" .-> Mail["Visitor's e-mail client"]
+    Browser -- "HTTPS GET" --> HT
+    HT --> Files
+    Mail -. "opens mail app (mailto:)" .-> MailApp["Visitor's e-mail client"]

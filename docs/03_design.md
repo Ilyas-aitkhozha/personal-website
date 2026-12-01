@@ -1,6 +1,6 @@
 # T3. Software design and UML
 
-Version: 0.1 (before Checkpoint #02)
+Version: 1.0 (updated 1 December 2026 after refactoring E04 and review E07; v0.1 was written before Checkpoint #02)
 
 ## 1. Sitemap
 Source: `diagrams/sitemap.mmd`
@@ -99,12 +99,12 @@ All three are editable Mermaid sources; rendered PNGs go into the report.
 ## 4. Architecture
 
 - **Type:** single-page application built into static files (React 18 + TypeScript + Vite + Tailwind CSS). The `dist/` folder is uploaded to InfinityFree `htdocs/`. No server code, no database.
-- **Page / component structure:** `Layout` (skip link, `Header`, `<main>`, `Footer`) wraps six pages. Shared building blocks: `Section`, `Card`, `Tag`, `LanguageSwitcher`, `MobileMenu`, `ContactForm`.
+- **Page / component structure (as built):** `App.tsx` holds only the routes. `components/Layout` (skip link, `Header`, `<main>`, `Footer`, scroll to `#hash`) wraps the pages; `components/LanguageGuard` lets only `kk`, `ru`, `en` through and shows `pages/NotFound` otherwise; `components/RedirectRoot` sends `/` to the last language. Pages: `Home`, `Education`, `Experience`, `Beyond`, `Contact`, `NotFound`; shared: `PageIntro`, `LanguageSwitcher`, `hooks/usePageMeta`, `lib/mailto` (validation and mailto URL), `i18n.ts`. The planned `Card`/`Tag`/`ContactForm` components were not split out because each is used on one page only.
 - **Navigation:** react-router routes `/:lang`, `/:lang/education`, `/:lang/experience`, `/:lang/beyond`, `/:lang/contact`, `*` -> NotFound. An invalid `lang` also shows NotFound. Header menu marks the active page with `aria-current="page"`.
 - **Language switching:** the language is part of the URL. `LanguageSwitcher` replaces the first path segment and keeps the rest (`/en/education` -> `/kk/education`). `usePageMeta` sets `<html lang>`, `document.title` and the meta description for each page and language.
 - **Content storage:** all texts live in `src/content/kk.ts`, `ru.ts`, `en.ts`. Each file exports an object of the TypeScript type `SiteContent`; the compiler fails the build if any key is missing in one language, which protects the "complete translation" requirement. Components contain no hard-coded visible text.
 - **State:** only the chosen language is stored in `localStorage` (wrapped in try/catch; the site still works if storage is blocked). No cookies.
-- **Hosting:** `.htaccess` forces HTTPS and rewrites unknown paths to `index.html` so deep links like `/ru/contact` work after reload.
+- **Hosting:** `.htaccess` forces HTTPS, rewrites the known routes to `index.html` (200) so deep links like `/ru/contact` work after reload, answers any other missing path with HTTP 404 whose body is `index.html` (React shows the 404 page), and sets security headers including a `'self'`-only Content-Security-Policy (changes after review E07).
 
 ## 5. Design decisions and trade-offs
 

@@ -7,7 +7,7 @@ sequenceDiagram
     participant S as localStorage
 
     V->>LS: clicks "ҚАЗ" on /en/education
-    LS->>R: navigate("/kk/education")
+    LS->>R: navigate("/kk/education") (new history entry, Back returns to /en)
     LS->>S: setItem("lang", "kk") (try/catch)
     R->>L: render Education with lang = "kk"
     L->>C: getContent("kk")

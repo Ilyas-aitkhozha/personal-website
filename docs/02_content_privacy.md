@@ -37,6 +37,7 @@ No photographs or information about other people are published. The hackathon te
 | Certificate scan, certificate number, QR code, patronymic | **Omitted** | Document and unique identifier; the assignment forbids publishing documents |
 | Portrait photo | Public | Author agrees; no other people, no location details |
 | Telegram username, e-mail address, GitHub | Public | Chosen contact channels |
+| Student ID (24B031612) | Public, in the site address only | The author chose the subdomain `24b031612.freedev.app` as in the course example; the ID is not repeated on the pages |
 | LinkedIn | Omitted | Author's choice |
 | Phone number, home address, IIN / student ID, date of birth | **Private - never published** | Unnecessary personal data |
 | Grades / GPA | **Private - never published** | Forbidden by the brief |
