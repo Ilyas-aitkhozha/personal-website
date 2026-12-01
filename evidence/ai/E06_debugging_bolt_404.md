@@ -1,7 +1,7 @@
 # E06 - Debugging: unknown language path showed Home instead of 404 (Bolt.new)
 
 - Purpose: debugging a defect found on the deployed site
-- Tool: Bolt.new (free plan). Model: TO FILL if visible
+- Tool: Bolt.new (free plan). Model: not shown in the Bolt chat
 - Date: 29 November 2026, about 12:58 (Asia/Qyzylorda)
 - Result: commit 80fd364
 - Defect found by: manual check of the public URL https://24b031612.freedev.app/abc (screenshot `evidence/deploy_v1/defect_abc_shows_home.png`)

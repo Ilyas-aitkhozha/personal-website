@@ -2,9 +2,9 @@
 
 - Purpose: implementation (T4, first usable output)
 - Tool: Bolt.new (free plan, template `bolt-vite-react-ts`)
-- Model: TO FILL (if visible in Bolt)
-- Date / time: 29 November 2026, about 12:20 (Asia/Qyzylorda) - TO CONFIRM
-- Bolt project link: TO FILL
+- Model: not shown in the Bolt chat
+- Date / time: 29 November 2026, about 12:20 (Asia/Qyzylorda); the first screenshot of the result was sent at 12:22
+- Bolt project: `sb1-anubbs84` (from the export file name `project-bolt-sb1-anubbs84.zip`), link https://bolt.new/~/sb1-anubbs84 - TO CONFIRM by the author
 - Input: full text of `prompts/01_initial_prompt.md` + attached `photo.jpg`
 - Output kept as commit `adbcaf8` (unchanged export)
 

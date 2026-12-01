@@ -1,0 +1,716 @@
+{
+  "config": {
+    "argv": [
+      "/opt/node22/bin/node",
+      "/home/claude/site/node_modules/.bin/playwright",
+      "test",
+      "--list"
+    ],
+    "configFile": "/home/claude/site/playwright.config.ts",
+    "rootDir": "/home/claude/site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/claude/site/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "",
+        "name": "",
+        "testDir": "/home/claude/site/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/claude/site/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "name": "",
+        "testDir": "/home/claude/site/tests",
+        "snapshotDir": "/home/claude/site/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:4180",
+          "launchOptions": {
+            "executablePath": "/usr/bin/google-chrome"
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidence/tests/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run build && npx vite preview --port 4180 --strictPort",
+      "url": "http://localhost:4180/en",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "apache.spec.ts",
+      "file": "apache.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-22 (AC-14, E07 F-02) known routes 200, unknown paths real 404 with the SPA 404 page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "90bdffbabcf7ebc1944c-c7073ffe8700678e48c4",
+          "file": "apache.spec.ts",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "TC-23 (NFR-05, E07 F-03) security headers present and CSP blocks nothing on any page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "90bdffbabcf7ebc1944c-93b984badcabd0516fdd",
+          "file": "apache.spec.ts",
+          "line": 21,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "site.spec.ts",
+      "file": "site.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Desktop 1280x720",
+          "file": "site.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-01 (AC-01) Home shows name, photo, role and menu without scrolling",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-5c997368af9983fbe467",
+              "file": "site.spec.ts",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "TC-02 (AC-02) menu links open the matching page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-6dad478c0418ac83eb79",
+              "file": "site.spec.ts",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "TC-03 (AC-03) switching language keeps the page and changes text, title and lang",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-2aeaa210e95c1d8c8123",
+              "file": "site.spec.ts",
+              "line": 42,
+              "column": 3
+            },
+            {
+              "title": "TC-04 (AC-04) \"/\" opens the last chosen language, otherwise English",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-73c2c87ad797bbaf573e",
+              "file": "site.spec.ts",
+              "line": 61,
+              "column": 3
+            },
+            {
+              "title": "TC-05 (AC-05) Education content [kk]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-a035d6aa52cf78fc8556",
+              "file": "site.spec.ts",
+              "line": 70,
+              "column": 5
+            },
+            {
+              "title": "TC-05 (AC-05) Education content [ru]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-b94ec52c957640fda38d",
+              "file": "site.spec.ts",
+              "line": 70,
+              "column": 5
+            },
+            {
+              "title": "TC-05 (AC-05) Education content [en]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-1863ae5fd97c7cd6c0ec",
+              "file": "site.spec.ts",
+              "line": 70,
+              "column": 5
+            },
+            {
+              "title": "TC-06 (AC-06) Experience shows job with dates, project with role and link, course",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-36878cf8f63d146fe53e",
+              "file": "site.spec.ts",
+              "line": 83,
+              "column": 3
+            },
+            {
+              "title": "TC-07 (AC-07) external links open in a new tab with noopener noreferrer",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-439b4710390dd6d46d25",
+              "file": "site.spec.ts",
+              "line": 95,
+              "column": 3
+            },
+            {
+              "title": "TC-08 (AC-08) Contact shows Telegram, e-mail, GitHub and privacy statement",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-8403e4bc97320d8bedc8",
+              "file": "site.spec.ts",
+              "line": 108,
+              "column": 3
+            },
+            {
+              "title": "TC-09 (AC-09) invalid form shows errors in the current language and opens nothing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-863925011426e90a4d52",
+              "file": "site.spec.ts",
+              "line": 116,
+              "column": 3
+            },
+            {
+              "title": "TC-10a (AC-10, automated part) valid input passes validation and builds the mailto link",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-344f95e116a1faf1b34d",
+              "file": "site.spec.ts",
+              "line": 134,
+              "column": 3
+            },
+            {
+              "title": "TC-13 (AC-13) page language and photo alt text",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-fc6b2033560b9ed8d2fa",
+              "file": "site.spec.ts",
+              "line": 147,
+              "column": 3
+            },
+            {
+              "title": "TC-14 (AC-14) unknown path /abc shows the 404 page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-4dc6c383bac568bad31c",
+              "file": "site.spec.ts",
+              "line": 157,
+              "column": 5
+            },
+            {
+              "title": "TC-14 (AC-14) unknown path /xx/contact shows the 404 page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-37945e2e5ccd9f6f5356",
+              "file": "site.spec.ts",
+              "line": 157,
+              "column": 5
+            },
+            {
+              "title": "TC-14 (AC-14) unknown path /en/unknown shows the 404 page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-6c13465751f888943424",
+              "file": "site.spec.ts",
+              "line": 157,
+              "column": 5
+            },
+            {
+              "title": "TC-12a (AC-12, automated part) keyboard: skip link first, all controls focusable with visible outline",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-9c3c50671fcf28c410d6",
+              "file": "site.spec.ts",
+              "line": 166,
+              "column": 3
+            },
+            {
+              "title": "TC-16 (DD-02) Back button returns to the previous language",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-4e7e220d52d50301440f",
+              "file": "site.spec.ts",
+              "line": 190,
+              "column": 3
+            },
+            {
+              "title": "TC-17 (AC-13, AC-14) 404 page has one h1 and marks the language of each block",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-fad4e7385fa07d4698a0",
+              "file": "site.spec.ts",
+              "line": 199,
+              "column": 3
+            },
+            {
+              "title": "TC-18 (AC-12, AC-13) navigation and language switcher are labelled for screen readers",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-798fb2bab14e4e0549a0",
+              "file": "site.spec.ts",
+              "line": 205,
+              "column": 3
+            },
+            {
+              "title": "TC-19 (E07 F-06) invalid submit focuses the first invalid field and announces the error",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-aacbcbe846ac1696deff",
+              "file": "site.spec.ts",
+              "line": 214,
+              "column": 3
+            },
+            {
+              "title": "TC-20 (E07 F-10) footer Privacy link scrolls to the privacy section",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-5f671f6e949562cc8d58",
+              "file": "site.spec.ts",
+              "line": 224,
+              "column": 3
+            },
+            {
+              "title": "TC-21 (E07 F-04) 404 page uses the remembered language for <html lang> and the h1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-1d35961c5a177c3ebdab",
+              "file": "site.spec.ts",
+              "line": 231,
+              "column": 3
+            },
+            {
+              "title": "A11Y axe-core WCAG 2.1 A/AA scan, all pages [kk]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-5924b8fd4f435c0a8c80",
+              "file": "site.spec.ts",
+              "line": 241,
+              "column": 5
+            },
+            {
+              "title": "A11Y axe-core WCAG 2.1 A/AA scan, all pages [ru]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-d3fffcb4ccd0b99bde49",
+              "file": "site.spec.ts",
+              "line": 241,
+              "column": 5
+            },
+            {
+              "title": "A11Y axe-core WCAG 2.1 A/AA scan, all pages [en]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-7aab550faffae98e35de",
+              "file": "site.spec.ts",
+              "line": 241,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "Mobile 375x812",
+          "file": "site.spec.ts",
+          "line": 254,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-11 (AC-11) no horizontal scroll, body text >= 16px, menu button works",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "5c02723ad68c2a0d50c5-d23a65132b3f5201475f",
+              "file": "site.spec.ts",
+              "line": 257,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-01T04:55:27.886Z",
+    "duration": 149.252,
+    "expected": 0,
+    "skipped": 29,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

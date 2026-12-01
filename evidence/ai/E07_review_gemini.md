@@ -1,7 +1,7 @@
 # E07 - Agentic code review (Gemini)
 
 - Purpose: review against requirements, security, accessibility and maintainability (T7)
-- Tool: Gemini (Gemini web app, new chat). Model: TO FILL if visible
+- Tool: Gemini (Gemini web app, new chat). Model: not recorded by the author
 - Date: 1 December 2026, about 09:45 - 09:50 (Asia/Qyzylorda)
 - Context engineering: one attached file `review_context.md` (requirements and NFRs, design decisions, repository map, full source of all code files, `.htaccess`, `package.json`) generated from commit `3eaf1a9`
 - Complete response: `evidence/ai/E07_gemini_review_raw.csv` (10 findings, verbatim)

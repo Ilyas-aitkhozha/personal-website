@@ -1,10 +1,10 @@
 # E05 - Testing: test plan from the acceptance criteria (Gemini)
 
 - Purpose: testing (T6) - turn AC-01..AC-14 into a test plan before writing tests
-- Tool: Gemini (Gemini web app, new chat outside the project). Model: TO FILL if visible
+- Tool: Gemini (Gemini web app, new chat outside the project). Model: not recorded by the author
 - Date: 29 November 2026, about 16:48 - 16:51 (Asia/Qyzylorda)
 - Context engineering: the prompt contained the route map, form rules, hosting URL and the full list of acceptance criteria; the AI was told not to write code
-- Screenshot of the chat: TO ADD
+- Screenshot of the chat: not saved; the answer was exported as a table (CSV) and is kept verbatim
 
 ## Exact prompt
 ```

@@ -1,7 +1,7 @@
 # E03 - Implementation: narrow change of the project card (Bolt.new)
 
 - Purpose: implementation / UI correction after inspecting v1 (problems 5: heading mixes title, event and date; double arrow)
-- Tool: Bolt.new (free plan). Model: TO FILL if visible
+- Tool: Bolt.new (free plan). Model: not shown in the Bolt chat
 - Date: 29 November 2026, about 12:28 (Asia/Qyzylorda)
 - Result: commit `a91eca0` (Bolt export), merged into main as `479e788`
 
