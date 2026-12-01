@@ -1,0 +1,27 @@
+## 2026-12-01T09:51:36+05:00 local Apache 2.4 (mod_rewrite, mod_headers, mod_ssl) serving dist/ with public/.htaccess
+http://localhost/en                        301 https://localhost/en
+https://localhost:8443/                    200 
+https://localhost:8443/en                  200 
+https://localhost:8443/kk/education        200 
+https://localhost:8443/ru/contact/         200 
+https://localhost:8443/en/beyond           200 
+https://localhost:8443/abc                 404 
+https://localhost:8443/xx/contact          404 
+https://localhost:8443/en/unknown          404 
+https://localhost:8443/photo.jpg           200 
+https://localhost:8443/assets/             403 
+### headers on /en
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Strict-Transport-Security: max-age=31536000
+Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Content-Type: text/html
+### body of /abc is the SPA shell
+/assets/index-BbhTE3aV.js
+/assets/index-BAO-EsOS.css
+<div id="root"></div>
+
+## after adding AddDefaultCharset
+Content-Type: text/html; charset=UTF-8

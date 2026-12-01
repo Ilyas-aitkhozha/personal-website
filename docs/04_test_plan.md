@@ -21,11 +21,11 @@ The live InfinityFree site blocks automated clients, so deployed-site checks are
 | AC-11 | 375 px: no horizontal scroll, text >= 16 px, menu button works | TC-11 (15 pages) | Auto | Pass |
 | AC-12 | Keyboard access with visible focus | TC-12a (Tab cycle, outline on every stop) / TC-12 (manual) | Auto / Manual | Pass / **pending (author)** |
 | AC-13 | Correct page language, photo alt text | TC-13, TC-17, TC-18 | Auto | Pass |
-| AC-14 | Unknown path shows 404 | TC-14 x3 paths, TC-17; D-06 on live site | Auto + Manual | Pass (failed on live v1, fixed in `80fd364`, re-checked on live v1.1) |
+| AC-14 | Unknown path shows 404 | TC-14 x3 paths, TC-17, TC-21, TC-22 (real HTTP 404 on Apache); D-06 on live site | Auto + Manual | Pass (failed on live v1, fixed in `80fd364`; HTTP status fixed after E07) |
 | NFR-03 | WCAG 2.1 A/AA (axe-core) on all pages incl. 404, 3 languages | A11Y x3 | Auto | Pass (failed in run 1, fixed) |
 | DD-02 | Back button returns to previous language | TC-16 | Auto | Pass |
 | NFR-08 | Chrome, Firefox, Safari, Edge | TC-15 | Manual | **pending (author)**; Safari iOS checked in D-04 |
-| NFR-05 | HTTPS, HTTP redirect | D-02, D-05 | Manual (live) | Pass |
+| NFR-05 | HTTPS, HTTP redirect, security headers | D-02, D-05 (live); TC-23 (Apache) | Manual + Auto | Pass |
 | NFR-09 | UTF-8, Kazakh letters on deployed site | D-03 | Manual (live) | Pass |
 
 ## 2. Test runs
@@ -34,7 +34,8 @@ The live InfinityFree site blocks automated clients, so deployed-site checks are
 |---|---|---|---|
 | 1 | `6740d59` | 17 passed, 4 failed | `evidence/tests/run1_before_fixes.txt`, `run1_results.json` |
 | 2 | `b2a3630` | 24 passed, 0 failed | `evidence/tests/run2_after_fixes.txt`, `run2_results.json` |
-| 3 | translation review commit | 24 passed (TC-12a also 10/10 on repeat) | `evidence/tests/run3_after_translation_review.txt`, `run3_results.json` |
+| 4 | review fixes commit | 29 passed (incl. TC-19..TC-23, Apache TC-22/23 with `APACHE_URL`) | `evidence/tests/run4_after_review.txt`, `run4_results.json` |
+| 3 | `3eaf1a9` | 24 passed (TC-12a also 10/10 on repeat) | `evidence/tests/run3_after_translation_review.txt`, `run3_results.json` |
 
 ## 3. Defects found and corrected
 
@@ -47,6 +48,10 @@ The live InfinityFree site blocks automated clients, so deployed-site checks are
 | DEF-05 | Code review after E04 | `<nav>` labelled "Home"; language buttons without `lang` / pressed state; divider read aloud | `navLabel` key in 3 languages, `role="group"`, `lang`, `aria-pressed`, `aria-hidden` divider | TC-18, axe |
 | DEF-06 | Code review | Language switch used `replace`, so Back did not return to the previous language (contradicted DD-02) | Normal navigation (history entry) | TC-16 |
 | DEF-07 | Live 404 screenshot | Three `<h1>` on the 404 page, no language marking per block | One `<h1>`, other languages `<h2>` (smaller), `lang` on each block | TC-17 |
+| DEF-08 | E07 review F-02, measured on Apache | Unknown paths answered HTTP 200 (soft 404) | Route whitelist + `ErrorDocument 404 /index.html` | TC-22 (Apache): 404 |
+| DEF-09 | E07 F-03 | No security headers | CSP, nosniff, X-Frame-Options, Referrer-Policy, Permissions-Policy, HSTS | TC-23 (Apache) |
+| DEF-10 | E07 F-10 | Footer "Privacy" link did not scroll to the section | Scroll to hash in `Layout` | TC-20 |
+| DEF-11 | E07 F-06, F-07, F-04 | Form errors not announced / focus lost; Escape lost focus; 404 language mismatch | `role=alert` + focus, menu button ref, remembered language on 404 | TC-19, TC-11, TC-21 |
 | TEST-02 | Run 3 | Flaky test: TC-12a pressed Tab before the app had rendered, so the first focus was not on the skip link (failed once, passed 5/5 on repeat) | Test waits for the `<h1>` before pressing Tab | Run 3 + 10 repeats, all passed |
 | TEST-01 | Run 1 | Test defect (not a site defect): TC-12a pressed Tab 30 times on a page with ~16 controls and treated focus returning to `<body>` as a failure | Loop stops when focus leaves the page | Run 2 |
 
